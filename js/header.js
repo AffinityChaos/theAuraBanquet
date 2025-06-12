@@ -17,7 +17,7 @@ if (header) {
 // nav link active class transition
 
 const tabs = document.querySelectorAll('.nav-item>a');
-console.log(tabs);
+// console.log(tabs);
 
 if (tabs.length > 0) {
     tabs.forEach((tab) => {
@@ -160,7 +160,8 @@ const generateTestimonials = () => {
             </div>
         </div>`
     ));
-    testimonialContainer.innerHTML = testArray.join('');
+    // console.log(testArray.join(''))
+    // testimonialContainer.innerHTML = testArray.join('');
     const testimonial = new Swiper('.testimonial', {
         effect: "coverflow",
         grabCursor: true,

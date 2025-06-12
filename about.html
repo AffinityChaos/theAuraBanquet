@@ -1,59 +1,348 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Aura Banquet & Resort</title>
+    <title>The Aura Banquet & Resort || About Us</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
     <link rel="stylesheet" href="css/style.css" />
 </head>
+
 <body>
-    <section id="about-us" class="bg-white py-16">
-    <div class="container mx-auto px-4 lg:px-16">
-        <div class="text-center mb-12">
-            <h2 class="text-4xl font-bold text-primary-dark font-family-secondary">About Us</h2>
-            <p class="text-lg text-gray-700 mt-4 max-w-3xl mx-auto">Welcome to [Your Banquet Hall Name] – where cherished memories are made. We specialize in creating enchanting spaces for all your life's special moments, from elegant weddings to corporate events.</p>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-            <!-- Mission and Vision -->
-            <div>
-                <h3 class="text-2xl font-bold text-primary-dark mb-4">Our Mission and Vision</h3>
-                <p class="text-gray-700 leading-relaxed">Our mission is to provide an elegant and versatile venue with unparalleled service, ensuring that every event we host becomes a lifelong memory. We aspire to be the premier choice for celebrations, known for our commitment to quality and guest satisfaction.</p>
+    <div
+        class="hidden lg:block fixed z-50 rounded-full lg:w-12 lg:h-12 xl:w-14 xl:h-14 shadow-md shadow-gray-100 lg:top-40 xl:top-50 right-8 overflow-hideen">
+        <a href="https://wa.me/919999749921?text=Hello%20I%27m%20interested%20in%20booking%20the%20banquet%20hall."
+            class="w-full h-full flex items-center justify-center lg:text-2xl xl:text-4xl bg-green-800 rounded-full text-primary text-tertiary">
+            <i class="fa-brands fa-whatsapp">
+            </i>
+        </a>
+    </div>
+    <div
+        class="hidden lg:block fixed z-50 rounded-full lg:w-12 lg:h-12 xl:w-14 xl:h-14 shadow-md shadow-green-300 lg:top-25 xl:top-30 right-8">
+        <a href="tel:9599194171"
+            class="w-full h-full flex items-center justify-center xl:text-3xl lg:text-2xl bg-green-800 rounded-full text-primary text-tertiary">
+            <i class="fa-solid fa-phone">
+            </i>
+        </a>
+    </div>
+    <header class="shadow-md shadow-gray-100 w-full primary" id="header">
+        <div class="flex  lg:mx-25 justify-between gap-x-6 items-center py-3">
+            <div class="mx-2">
+                <a href="index.html"><img src="assets/THE AURA FL-01.png" alt="" class="w-24 lg:w-18 xl:w-24"></a>
             </div>
+            <div class="block lg:hidden mx-2">
+                <button onclick="mobileNav()"
+                    class="hamburger-menu flex flex-col justify-center items-center gap-y-1 p-2" id="hamburger-btn">
+                    <!-- <span class="line w-8 h-1 burger rounded transition-transform duration-300"></span>
+                    <span class="line w-8 h-1 burger rounded transition-transform duration-300"></span>
+                    <span class="line w-8 h-1 burger rounded transition-transform duration-300"></span> -->
+                    <i class="fa-solid fa-bars text-3xl text-primary"></i>
+                </button>
 
-            <!-- Unique Features -->
-            <div>
-                <h3 class="text-2xl font-bold text-primary-dark mb-4">What We Offer</h3>
-                <ul class="list-disc list-inside text-gray-700 leading-relaxed">
-                    <li>Luxurious guest accommodations</li>
-                    <li>Sparkling swimming pool</li>
-                    <li>Versatile indoor and outdoor event spaces</li>
-                    <li>State-of-the-art audiovisual equipment</li>
-                    <li>Ample parking facilities</li>
+            </div>
+            <nav class="absolute lg:static top-24 w-full lg:w-fit lg:rounded-full navbar-show" id="navbar">
+                <ul
+                    class="w-full lg:py-0 px-0 mx-2 lg:mx-0 lg:flex gap-x-6 lg:gap-x-0 text-primary nav-list mt-3 lg:mt-0">
+                    <li class="nav-item border-b lg:border-0"><a href="index.html"
+                            class="w-full lg:w-30 xl:w-36 text-xl lg:text-sm xl:text-lg text-tertiary font-semibold font-family-primary px-1 lg:px-4 lg:text-center py-2 inline-block ">Home</a>
+                    </li>
+                    <li class="nav-item border-b lg:border-0"><a href="about.html"
+                            class="w-full lg:w-30 xl:w-36 text-xl lg:text-sm xl:text-lg text-tertiary active rounded font-semibold font-family-primary px-1 lg:px-4 lg:text-center py-2 inline-block">About
+                            Us</a></li>
+                    <li class="nav-item border-b lg:border-0"><a href="#"
+                            class="w-full lg:w-30 xl:w-36 text-xl lg:text-sm xl:text-lg text-tertiary font-semibold font-family-primary px-1 lg:px-4 lg:text-center py-2 inline-block">Services</a>
+                    </li>
+                    <li class="nav-item border-b lg:border-0"><a href="#"
+                            class="w-full lg:w-30 xl:w-36 text-xl lg:text-sm xl:text-lg text-tertiary font-semibold font-family-primary px-1 lg:px-4 lg:text-center py-2 inline-block">Gallery</a>
+                    </li>
+                    <li class="nav-item border-b lg:border-0 "><a href="contact.html"
+                            class="w-full lg:w-30 xl:w-36 text-xl lg:text-sm xl:text-lg text-tertiary font-semibold font-family-primary px-1 lg:px-4 lg:text-center py-2 inline-block">Contact
+                            Us</a></li>
                 </ul>
-            </div>
 
-            <!-- History and Experience -->
-            <div>
-                <h3 class="text-2xl font-bold text-primary-dark mb-4">Our Story</h3>
-                <p class="text-gray-700 leading-relaxed">Established in [Year], [Your Banquet Hall Name] has hosted over 1,000 events, each curated with precision and care. With years of experience, we understand what it takes to make your occasion truly special.</p>
-            </div>
 
-            <!-- Team and Approach -->
-            <div>
-                <h3 class="text-2xl font-bold text-primary-dark mb-4">Our Team and Commitment</h3>
-                <p class="text-gray-700 leading-relaxed">Our dedicated team of event planners, chefs, and support staff work tirelessly to ensure your special day is seamless and stress-free. We pride ourselves on tailoring each event to meet the unique needs of our guests, offering custom packages and attentive service.</p>
-            </div>
+                <ul class="flex lg:hidden p-2 text-primary my-2">
+
+                    <li class="w-8 h-8  shadow rounded-full  mx-1.2">
+                        <a href="www.facebook.com/theaurahotels"
+                            class="w-full h-full flex items-center justify-center text-tertiary">
+                            <i class="fa-brands fa-facebook text-xl "></i>
+                        </a>
+                    </li>
+                    <li class="w-8 h-8 shadow rounded-full  mx-1.2">
+                        <a href="www.instagram.com/theaura_hotels"
+                            class="w-full h-full flex items-center justify-center text-tertiary">
+                            <i class="fa-brands fa-instagram text-xl"></i>
+                        </a>
+                    </li>
+                    <li class="w-8 h-8 shadow rounded-full  mx-1.2">
+                        <a href="www.youtube.com/@TheAuraHotels"
+                            class="w-full h-full flex items-center justify-center text-tertiary">
+                            <i class="fa-brands fa-youtube text-xl"></i>
+                        </a>
+                    </li>
+                </ul>
+
+                <ul class="px-4 text-primary lg:hidden py-2 mb-3 lg:mb-0">
+                    <li>
+                        Near Supertech Capetown, Sector 74, Noida, Uttar Pradesh 201304
+                    </li>
+                    <li>
+                        <a href="tel:9599194171" class="flex items-center gap-1 font-semibold">
+                            <i class="fa-solid fa-phone text-hover text-lg"> :</i> +91 9599-194-171
+                        </a>
+                    </li>
+                    <li>
+                        <a href="mailto:theaurahotelbanquets@gmail.com" class="flex items-center gap-1 font-semibold">
+                            <i class="fa-regular fa-envelope text-hover text-lg"> <strong>:</strong></i>
+                            theaurahotelbanquets@gmail.com
+                        </a>
+                    </li>
+
+                </ul>
+            </nav>
         </div>
-
-        <div class="text-center mt-12">
-            <a href="#contact" class="bg-primary-dark text-white px-6 py-3 rounded-lg font-semibold shadow-md hover:bg-primary-light transition">Schedule a Tour</a>
+    </header>
+    <div class="w-full h-[36vh] lg:h-[100vh] primary">
+        <div class="w-full h-full">
+            <img src="assets/img/MUKE1042.JPG" alt="" class="w-full h-full">
         </div>
     </div>
-</section>
+    <section id="about-us" class="lg:px-25 py-10 lg:py-12 xl:py-20 font-family-primary px-2">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div>
+                <div class="mb-8">
+                    <h2 class="text-4xl font-bold text-hover font-family-secondary mb-4">About Us</h2>
+                    <p class="text-gray-700 leading-relaxed lg:text-sm xl:text-lg xl:mr-40 lg:mr-20">Welcome to Aura
+                        Banquet & Resort– where
+                        cherished memories are made. We specialize in creating enchanting spaces for all your life's
+                        special moments, from elegant weddings to corporate events.</p>
+                </div>
 
+                <!-- History and Experience -->
+                <div class="grid sm:grid-cols-2 md:grid-cols-2 gap-4 mr-6">
+                    <div class="flex flex-row my-2 gap-x-6">
+                        <img src="assets/icons/area.png" alt="" class="w-16 h-16">
+                        <div>
+                            <h3 class="text-xl font-semibold text-hover my-1"> 500 sq. ft.</h3>
+                            <p class="text-xs font-bold text-primary">Square Feet Area</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-row  my-2 gap-x-6">
+                        <img src="assets/icons/xp.png" alt="" class="w-16 h-16">
+                        <div>
+                            <h3 class="text-xl font-semibold text-hover my-1">40+</h3>
+                            <p class="text-xs font-bold text-primary">Years of Experience</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-row gap-x-6">
+                        <img src="assets/icons/no.png" alt="" class="w-16 h-16">
+                        <div>
+                            <h3 class="text-xl font-semibold text-hover my-1">300+ </h3>
+                            <p class="text-xs font-bold text-primary">Ceremonies Hosted</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-row gap-x-6">
+                        <img src="assets/icons/capacity.png" alt="" class="w-16 h-16">
+                        <div>
+                            <h3 class="text-xl font-semibold text-hover my-1">Up to 1,000</h3>
+                            <p class="text-xs font-bold text-primary">Guest Capacity</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="shadow-lg shadow-green-950 rounded-lg overflow-hideen object-cover p-1">
+                <img src="assets/img/MUKE1004.JPG" alt="" class="w-full h-full rounded-lg">
+            </div>
+            <!-- Mission and Vision -->
+            <div class="mt-2 lg:mt-10">
+                <h3 class="text-2xl font-bold text-hover mb-4 font-family-secondary">Our Mission and Vision</h3>
+                <p class="text-gray-700 leading-relaxed lg:text-sm xl:text-lg ">Our mission is to provide an
+                    elegant and versatile venue
+                    with unparalleled service, ensuring that every event we host becomes a lifelong memory. We
+                    aspire to be the premier choice for celebrations, known for our commitment to quality and guest
+                    satisfaction.</p>
+            </div>
+            <!-- Team and Approach -->
+            <div class="mt-2 lg:mt-10">
+                <h3 class="text-2xl font-bold text-hover mb-4 font-family-secondary">Our Team and Commitment</h3>
+                <p class="text-gray-700 leading-relaxed lg:text-sm xl:text-lg">Our dedicated team of event
+                    planners, chefs, and support
+                    staff work tirelessly to ensure your special day is seamless and stress-free. We pride ourselves
+                    on tailoring each event to meet the unique needs of our guests, offering custom packages and
+                    attentive service.</p>
+            </div>
+        </div>
+
+    </section>
+    <!-- why choose us -->
+    <div class="lg:px-25 py-10 lg:py-12 xl:py-20 primary-light font-family-primary px-2">
+        <h2 class="text-4xl font-bold text-hover font-family-secondary">Why Choose Us ?</h2>
+        <p class="text-primary text-semibold text-sm xl:text-lg lg:w-[50%] p-2">At The Aura Banquet & Resort, we
+            ensure your events are as
+            extraordinary as you envision them.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4  my-6 mt-10">
+            <div class="p-6 border-r-0 lg:border-r border-b bg-secondary text-primary">
+                <img src="assets/icons/1.png" alt="" class="w-24 h-24 mb-2">
+                <h3 class="text-2xl lg:text-lg xl:text-2xl font-semibold mb-2 text-hover">Elegant Venue Design</h3>
+                <p>Luxurious interiors and customizable themes tailored to your needs.</p>
+            </div>
+            <div class="p-6 border-r-0 lg:border-r border-b bg-secondary text-primary">
+                <img src="assets/icons/2.png" alt="" class="w-24 h-24 mb-2">
+                <h3 class="text-2xl lg:text-lg xl:text-2xl font-semibold mb-2 text-hover">Exceptional Hospitality
+                </h3>
+                <p>Our trained staff and event managers ensure a seamless experience.</p>
+            </div>
+            <div class="p-6 border-r-0 lg:border-l-0 xl:border-l-0 xl:border-r border-b bg-secondary text-primary">
+                <img src="assets/icons/3.png" alt="" class="w-24 h-24 mb-2">
+                <h3 class="text-2xl lg:text-lg xl:text-2xl font-semibold mb-2 text-hover">Comprehensive Services
+                </h3>
+                <p>From catering to decor, we cover every aspect to make your event unforgettable.</p>
+            </div>
+            <div class="p-6 lg:border-r xl:border-r-0 xl:border-l border-b bg-secondary text-primary">
+                <img src="assets/icons/4.png" alt="" class="w-24 h-24 mb-2">
+                <h3 class="text-2xl lg:text-lg xl:text-2xl font-semibold mb-2 text-hover">Luxurious Rooms</h3>
+                <p>Relax in our elegantly designed rooms for a perfect getaway.</p>
+            </div>
+            <div class="p-6 border-r-0 lg:border-r border-b xl:border-b-0 bg-secondary text-primary">
+                <img src="assets/icons/5.png" alt="" class="w-24 h-24 mb-2">
+                <h3 class="text-2xl lg:text-lg xl:text-2xl font-semibold mb-2 text-hover">Scenic Swimming Pool</h3>
+                <p>Host poolside parties or unwind with a stunning view.</p>
+            </div>
+            <div
+                class="p-6 border-r-0 lg:border-l-0 xl:border-l-0 xl:border-r border-b xl:border-b-0 bg-secondary text-primary">
+                <img src="assets/icons/6.png" alt="" class="w-24 h-24 mb-2">
+                <h3 class="text-2xl lg:text-lg xl:text-2xl font-semibold mb-2 text-hover">Outdoor Spaces</h3>
+                <p>Celebrate under the open sky in our lush, green venues.</p>
+            </div>
+            <div class="p-6 lg:border-r bg-secondary text-primary">
+                <img src="assets/icons/7.png" alt="" class="w-24 h-24 mb-2">
+                <h3 class="text-2xl lg:text-lg xl:text-2xl font-semibold mb-2 text-hover">Indoor Spaces</h3>
+                <p>Elegant halls designed to host unforgettable events.</p>
+            </div>
+            <div class="p-6 lg:border-r xl:border-r-0 bg-secondary text-primary">
+                <img src="assets/icons/8.png" alt="" class="w-24 h-24 mb-2">
+                <h3 class="text-2xl lg:text-lg xl:text-2xl font-semibold mb-2 text-hover">Ample Parking Facilities
+                </h3>
+                <p>Ample parking space ensures convenience and ease for all your guests.</p>
+            </div>
+        </div>
+
+    </div>
+    <div class="lg:px-25 py-10 lg:py-12 xl:py-20 px-2">
+        <h2 class="text-4xl font-bold text-hover font-family-secondary">Our Location</h2>
+        <p class="text-primary text-semibold text-sm xl:text-lg lg:w-[50%] p-2"></p>
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3503.7083602694474!2d77.3904811!3d28.578519!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cef02bf0979ed%3A0x67b77728e5301dff!2sThe%20Aura!5e0!3m2!1sen!2sin!4v1749532221057!5m2!1sen!2sin"
+            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            class="hidden w-full lg:block p-3 shadow-md shadow-gray-100 h-[60vh] border rounded-xl"></iframe>
+    </div>
+
+    <footer class="shadow-md shadow-gray-100 border pt-4 lg:pt-12 bg-black">
+        <div class="lg:mx-25 flex flex-col lg:flex-row py-2 lg:py-12">
+            <div class="w-full lg:w-60 xl:w-80 h-fit ">
+                <a href="index.html" class="w-full block mx-auto lg:mx-0 px-3 lg:px-2"><img
+                        src="assets/THE AURA FL-01.png" alt="" class="w-40 lg:w-30 xl:w-42"></a>
+                <!-- contact details -->
+                <ul class="hidden lg:flex w-48 px-2 py-2 text-primary gap-x-1 my-1">
+                    <li class="w-8 h-8 shadow rounded-full  mx-1.2 shadow-green-300 ">
+                        <a href="www.youtube.com/@TheAuraHotels"
+                            class="w-full h-full flex items-center justify-center text-tertiary">
+                            <i class="fa-brands fa-youtube text-2xl"></i>
+                        </a>
+                    </li>
+                    <li class="w-8 h-8  shadow rounded-full shadow-green-300 mx-1.2">
+                        <a href="www.facebook.com/theaurahotels"
+                            class="w-full h-full flex items-center justify-center text-tertiary">
+                            <i class="fa-brands fa-facebook text-2xl "></i>
+                        </a>
+                    </li>
+                    <li class="w-8 h-8 shadow rounded-full  mx-1.2 shadow-green-300 ">
+                        <a href="www.instagram.com/theaura_hotels"
+                            class="w-full h-full flex items-center justify-center text-tertiary">
+                            <i class="fa-brands fa-instagram text-2xl"></i>
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+            <div class="w-full lg:w-60  xl:w-80 my-2 lg:my-0">
+                <h3 class="text-hover font-semibold text-2xl lg:text-xl xl:text-2xl font-family-primary">Quick Links
+                </h3>
+                <ul class="lg:px-2 my-2 lg:my-1 xl:my-2">
+                    <li>
+                        <a href="index.html"
+                            class="text-primary text-tertiary font-family-primary py-1 lg:text-sm xl:text-lg">Home</a>
+                    </li>
+                    <li>
+                        <a href="#"
+                            class="text-primary text-tertiary font-family-primary py-1 lg:text-sm xl:text-lg">About
+                            Us</a>
+                    </li>
+                    <li>
+                        <a href="#"
+                            class="text-primary text-tertiary font-family-primary py-1 lg:text-sm xl:text-lg">Services</a>
+                    </li>
+                    <li>
+                        <a href="#"
+                            class="text-primary text-tertiary font-family-primary py-1 lg:text-sm xl:text-lg">Gallery</a>
+                    </li>
+                    <li>
+                        <a href="#"
+                            class="text-primary text-tertiary font-family-primary py-1 lg:text-sm xl:text-lg">Contact
+                            Us</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="w-full lg:w-60  xl:w-80 my-2 lg:my-0">
+                <h3 class="text-hover font-semibold text-2xl lg:text-xl xl:text-2xl font-family-primary">Useful Links
+                </h3>
+                <ul class="lg:px-2 my-2 lg:my-1 xl:my-2 text-primary font-family-primary">
+                    <li><a href=""
+                            class="text-primary text-tertiary font-family-primary py-1 lg:text-sm xl:text-lg">Privacy
+                            Policy</a></li>
+                    <li><a href=""
+                            class="text-primary text-tertiary font-family-primary py-1 lg:text-sm xl:text-lg">Terms &
+                            Conditions</a></li>
+                    <li><a href=""
+                            class="text-primary text-tertiary font-family-primary py-1 lg:text-sm xl:text-lg">FAQs</a>
+                    </li>
+                    <li><a href=""
+                            class="text-primary text-tertiary font-family-primary py-1 lg:text-sm xl:text-lg">Book an
+                            appointment</a></li>
+                </ul>
+            </div>
+            <div class="w-full lg:w-60 xl:w-80 ">
+                <h3 class="text-hover font-semibold text-2xl lg:text-xl xl:text-2xl font-family-primary"> Connect With
+                    Us</h3>
+                <address class="text-sm xl:text-lg text-primary font-family-primary mt-2 mb-1 lg:my-2">Near Supertech
+                    Capetown, Sector 74, Noida, Uttar Pradesh 201304</address>
+                <ul class="text-primary font-family-primary ">
+                    <li>
+                        <a href="tel:9599194171" class="text-sm xl:text-md text-tertiary">
+                            +91 9599-194-171
+                        </a>
+                    </li>
+                    <li>
+                        <a href="mailto:theaurahotelbanquets@gmail.com" class="text-sm xl:text-md text-tertiary">
+                            theaurahotelbanquets@gmail.com
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+        <div class="lg:mx-25 border-t-1 border-white my-1 text-primary text-center py-4 lg:text-xs xl:text-lg">
+            <p>Copyright © 2025. All rights reserved. Powered by RANTechnology</p>
+        </div>
+    </footer>
+
+    <script src="js/header.js"></script>
 </body>
+
 </html>

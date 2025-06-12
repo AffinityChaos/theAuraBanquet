@@ -2,32 +2,297 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Aura Banquet & Resort || Contact Us</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
     <link rel="stylesheet" href="css/style.css" />
 </head>
 
 <body>
-    <div class="w-[280px] border rounded-lg text-sm p-2">
-        <div class="flex flex-wrap gap-2 items-center border-b p-2">
-            <img src="assets/THE AURA FL-01.jpg" alt="" class="w-15 rounded-full shadow-green-300 ">
-            <div>
-                <h4 class="font-bold text-lg">Customer Name</h4>
+    <div
+        class="hidden lg:block fixed z-50 rounded-full lg:w-12 lg:h-12 xl:w-14 xl:h-14 shadow-md shadow-gray-100 lg:top-40 xl:top-50 right-8 overflow-hideen">
+        <a href="https://wa.me/919999749921?text=Hello%20I%27m%20interested%20in%20booking%20the%20banquet%20hall."
+            class="w-full h-full flex items-center justify-center lg:text-2xl xl:text-4xl bg-green-800 rounded-full text-primary text-tertiary">
+            <i class="fa-brands fa-whatsapp"> </i>
+        </a>
+    </div>
+    <div
+        class="hidden lg:block fixed z-50 rounded-full lg:w-12 lg:h-12 xl:w-14 xl:h-14 shadow-md shadow-green-300 lg:top-25 xl:top-30 right-8">
+        <a href="tel:9599194171"
+            class="w-full h-full flex items-center justify-center xl:text-3xl lg:text-2xl bg-green-800 rounded-full text-primary text-tertiary">
+            <i class="fa-solid fa-phone"> </i>
+        </a>
+    </div>
+    <header class="shadow-md shadow-gray-100 w-full primary" id="header">
+        <div class="flex lg:mx-25 justify-between gap-x-6 items-center py-3">
+            <div class="mx-2">
+                <a href="index.html"><img src="assets/THE AURA FL-01.png" alt="" class="w-24 lg:w-18 xl:w-24" /></a>
+            </div>
+            <div class="block lg:hidden mx-2">
+                <button onclick="mobileNav()"
+                    class="hamburger-menu flex flex-col justify-center items-center gap-y-1 p-2" id="hamburger-btn">
+                    <!-- <span class="line w-8 h-1 burger rounded transition-transform duration-300"></span>
+                    <span class="line w-8 h-1 burger rounded transition-transform duration-300"></span>
+                    <span class="line w-8 h-1 burger rounded transition-transform duration-300"></span> -->
+                    <i class="fa-solid fa-bars text-3xl text-primary"></i>
+                </button>
+            </div>
+            <nav class="absolute lg:static top-24 w-full lg:w-fit lg:rounded-full navbar-show" id="navbar">
+                <ul
+                    class="w-full lg:py-0 px-0 mx-2 lg:mx-0 lg:flex gap-x-6 lg:gap-x-0 text-primary nav-list mt-3 lg:mt-0">
+                    <li class="nav-item border-b lg:border-0">
+                        <a href="index.html"
+                            class="w-full lg:w-30 xl:w-36 text-xl lg:text-sm xl:text-lg text-tertiary font-semibold font-family-primary px-1 lg:px-4 lg:text-center py-2 inline-block">Home</a>
+                    </li>
+                    <li class="nav-item border-b lg:border-0">
+                        <a href="about.html"
+                            class="w-full lg:w-30 xl:w-36 text-xl lg:text-sm xl:text-lg text-tertiary font-semibold font-family-primary px-1 lg:px-4 lg:text-center py-2 inline-block">About
+                            Us</a>
+                    </li>
+                    <li class="nav-item border-b lg:border-0">
+                        <a href="#"
+                            class="w-full lg:w-30 xl:w-36 text-xl lg:text-sm xl:text-lg text-tertiary font-semibold font-family-primary px-1 lg:px-4 lg:text-center py-2 inline-block">Services</a>
+                    </li>
+                    <li class="nav-item border-b lg:border-0">
+                        <a href="#"
+                            class="w-full lg:w-30 xl:w-36 text-xl lg:text-sm xl:text-lg text-tertiary font-semibold font-family-primary px-1 lg:px-4 lg:text-center py-2 inline-block">Gallery</a>
+                    </li>
+                    <li class="nav-item border-b lg:border-0">
+                        <a href="contact.html"
+                            class="w-full lg:w-30 xl:w-36 text-xl lg:text-sm xl:text-lg active rounded text-tertiary font-semibold font-family-primary px-1 lg:px-4 lg:text-center py-2 inline-block ">Contact
+                            Us</a>
+                    </li>
+                </ul>
+
+                <ul class="flex lg:hidden p-2 text-primary my-2">
+                    <li class="w-8 h-8 shadow rounded-full mx-1.2">
+                        <a href="www.facebook.com/theaurahotels"
+                            class="w-full h-full flex items-center justify-center text-tertiary">
+                            <i class="fa-brands fa-facebook text-xl"></i>
+                        </a>
+                    </li>
+                    <li class="w-8 h-8 shadow rounded-full mx-1.2">
+                        <a href="www.instagram.com/theaura_hotels"
+                            class="w-full h-full flex items-center justify-center text-tertiary">
+                            <i class="fa-brands fa-instagram text-xl"></i>
+                        </a>
+                    </li>
+                    <li class="w-8 h-8 shadow rounded-full mx-1.2">
+                        <a href="www.youtube.com/@TheAuraHotels"
+                            class="w-full h-full flex items-center justify-center text-tertiary">
+                            <i class="fa-brands fa-youtube text-xl"></i>
+                        </a>
+                    </li>
+                </ul>
+
+                <ul class="px-4 text-primary lg:hidden py-2 mb-3 lg:mb-0">
+                    <li>
+                        Near Supertech Capetown, Sector 74, Noida, Uttar Pradesh 201304
+                    </li>
+                    <li>
+                        <a href="tel:9599194171" class="flex items-center gap-1 font-semibold">
+                            <i class="fa-solid fa-phone text-hover text-lg"> :</i> +91
+                            9599-194-171
+                        </a>
+                    </li>
+                    <li>
+                        <a href="mailto:theaurahotelbanquets@gmail.com" class="flex items-center gap-1 font-semibold">
+                            <i class="fa-regular fa-envelope text-hover text-lg">
+                                <strong>:</strong></i>
+                            theaurahotelbanquets@gmail.com
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <div class="w-full h-[36vh] lg:h-[100vh] primary">
+        <div class="w-full h-full">
+            <img src="assets/img/MUKE1042.JPG" alt="" class="w-full h-full" />
+        </div>
+    </div>
+    <!-- contact details -->
+    <div class="lg:px-25 lg:px-25 py-10 lg:py-12 xl:py-20 flex font-family-primary flex-wrap">
+        <div class="w-full lg:w-[50%] px-4 lg:px-12 py-5 text-primary">
+            <div class="py-2">
+                <h3 class="text-hover text-3xl font-bold pb-5 font-family-secondary">
+                    Get In Touch
+                </h3>
+                <address class="lg:text-sm xl:text-md flex gap-x-2 lg:items-start">
+                    <i class="fa-solid fa-location-dot text-hover text-xl"></i>Near
+                    Supertech Capetown, Sector 74, Noida, Uttar Pradesh 201304
+                </address>
+                <ul class="flex flex-col my-3 gap-1">
+                    <li>
+                        <a href="tel:9599194171" class="text-tertiary text-sm flex items-center gap-x-2"><i
+                                class="fa-solid fa-phone text-md text-hover"></i>+91
+                            9599-194-171</a>
+                    </li>
+                    <li>
+                        <a href="mailto:theaurahotelbanquets@gmail.com"
+                            class="text-tertiary text-sm flex gap-x-2 items-center"><i
+                                class="fa-solid fa-envelope text-lg text-hover"></i>theaurahotelbanquets@gmail.com</a>
+                    </li>
+                </ul>
+            </div>
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3503.7083602694474!2d77.3904811!3d28.578519!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cef02bf0979ed%3A0x67b77728e5301dff!2sThe%20Aura!5e0!3m2!1sen!2sin!4v1749532221057!5m2!1sen!2sin"
+                allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                class="hidden w-full lg:block p-3 shadow-md shadow-gray-100 h-[330px] border rounded-xl"></iframe>
+        </div>
+        <div class="w-full lg:w-[50%] mx-2 lg:mx-0 shadow-lg shadow-gray-200 px-6 py-6 border rounded-xl text-primary">
+            <!-- <h3 class="text-3xl font-bold pb-5">To Enquire</h3> -->
+            <form action="">
+                <div class="flex flex-col my-2">
+                    <label for="name" class="text-sm text-hover my-1">Name</label>
+                    <input type="text" id="name" name="Name"
+                        class="text-sm shadow-md shadow-gray-200 border px-2 py-2 lg:py-1 xl:py-2 outline-none rounded-lg" />
+                </div>
+                <div class="flex flex-col my-2">
+                    <label for="email" class="text-sm text-hover my-1">Email</label>
+                    <input type="email" id="email" name="Email"
+                        class="text-sm shadow-md shadow-gray-200 border px-2 py-2 lg:py-1 xl:py-2 outline-none rounded-lg" />
+                </div>
+                <div class="flex flex-col my-2">
+                    <label for="eventType" class="text-sm text-hover my-1">Event Type</label>
+                    <select name="EventType" id="eventType"
+                        class="text-sm shadow-md shadow-gray-200 border px-2 py-2 lg:py-1 xl:py-2 outline-none rounded-lg">
+                        <option value="">--Select Event Type--</option>
+                        <option value="Commercial">Commercial Event</option>
+                    </select>
+                </div>
+                <div class="flex flex-col my-2">
+                    <label for="prefferedDate" class="text-sm text-hover my-1">Preferred Date</label>
+                    <input type="Date" id="prefferedDate" name="PrefferedDate"
+                        class="text-sm shadow-md shadow-gray-200 border px-2 py-2 lg:py-1 xl:py-2 outline-none rounded-lg" />
+                </div>
+                <div class="flex flex-col my-2">
+                    <label for="msg" class="text-sm text-hover my-1">Message</label>
+                    <textarea name="Message" id="msg" rows="4"
+                        class="text-sm shadow-md shadow-gray-200 border px-2 py-2 lg:py-1 xl:py-2 outline-none rounded-lg"></textarea>
+                </div>
+                <div class="flex flex-row my-3 gap-x-6">
+                    <button type="submit"
+                        class="cursor-pointer primary text-white px-6 py-4 rounded-lg font-semibold shadow-md text-tertiary">
+                        Send Enquiry
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <footer class="shadow-md shadow-gray-100 border pt-4 lg:pt-12 bg-black">
+        <div class="lg:mx-25 flex flex-col lg:flex-row py-2 lg:py-12">
+            <div class="w-full lg:w-60 xl:w-80 h-fit">
+                <a href="index.html" class="w-full block mx-auto lg:mx-0 px-3 lg:px-2"><img
+                        src="assets/THE AURA FL-01.png" alt="" class="w-40 lg:w-30 xl:w-42" /></a>
+                <!-- contact details -->
+                <ul class="hidden lg:flex w-48 px-2 py-2 text-primary gap-x-1 my-1">
+                    <li class="w-8 h-8 shadow rounded-full mx-1.2 shadow-green-300">
+                        <a href="www.youtube.com/@TheAuraHotels"
+                            class="w-full h-full flex items-center justify-center text-tertiary">
+                            <i class="fa-brands fa-youtube text-2xl"></i>
+                        </a>
+                    </li>
+                    <li class="w-8 h-8 shadow rounded-full shadow-green-300 mx-1.2">
+                        <a href="www.facebook.com/theaurahotels"
+                            class="w-full h-full flex items-center justify-center text-tertiary">
+                            <i class="fa-brands fa-facebook text-2xl"></i>
+                        </a>
+                    </li>
+                    <li class="w-8 h-8 shadow rounded-full mx-1.2 shadow-green-300">
+                        <a href="www.instagram.com/theaura_hotels"
+                            class="w-full h-full flex items-center justify-center text-tertiary">
+                            <i class="fa-brands fa-instagram text-2xl"></i>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div class="w-full lg:w-60 xl:w-80 my-2 lg:my-0">
+                <h3 class="text-hover font-semibold text-2xl lg:text-xl xl:text-2xl font-family-primary">
+                    Quick Links
+                </h3>
+                <ul class="lg:px-2 my-2 lg:my-1 xl:my-2">
+                    <li>
+                        <a href="index.html"
+                            class="text-primary text-tertiary font-family-primary py-1 lg:text-sm xl:text-lg">Home</a>
+                    </li>
+                    <li>
+                        <a href="#"
+                            class="text-primary text-tertiary font-family-primary py-1 lg:text-sm xl:text-lg">About
+                            Us</a>
+                    </li>
+                    <li>
+                        <a href="#"
+                            class="text-primary text-tertiary font-family-primary py-1 lg:text-sm xl:text-lg">Services</a>
+                    </li>
+                    <li>
+                        <a href="#"
+                            class="text-primary text-tertiary font-family-primary py-1 lg:text-sm xl:text-lg">Gallery</a>
+                    </li>
+                    <li>
+                        <a href="#"
+                            class="text-primary text-tertiary font-family-primary py-1 lg:text-sm xl:text-lg">Contact
+                            Us</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="w-full lg:w-60 xl:w-80 my-2 lg:my-0">
+                <h3 class="text-hover font-semibold text-2xl lg:text-xl xl:text-2xl font-family-primary">
+                    Useful Links
+                </h3>
+                <ul class="lg:px-2 my-2 lg:my-1 xl:my-2 text-primary font-family-primary">
+                    <li>
+                        <a href=""
+                            class="text-primary text-tertiary font-family-primary py-1 lg:text-sm xl:text-lg">Privacy
+                            Policy</a>
+                    </li>
+                    <li>
+                        <a href=""
+                            class="text-primary text-tertiary font-family-primary py-1 lg:text-sm xl:text-lg">Terms &
+                            Conditions</a>
+                    </li>
+                    <li>
+                        <a href=""
+                            class="text-primary text-tertiary font-family-primary py-1 lg:text-sm xl:text-lg">FAQs</a>
+                    </li>
+                    <li>
+                        <a href=""
+                            class="text-primary text-tertiary font-family-primary py-1 lg:text-sm xl:text-lg">Book an
+                            appointment</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="w-full lg:w-60 xl:w-80">
+                <h3 class="text-hover font-semibold text-2xl lg:text-xl xl:text-2xl font-family-primary">
+                    Connect With Us
+                </h3>
+                <address class="text-sm xl:text-lg text-primary font-family-primary mt-2 mb-1 lg:my-2">
+                    Near Supertech Capetown, Sector 74, Noida, Uttar Pradesh 201304
+                </address>
+                <ul class="text-primary font-family-primary">
+                    <li>
+                        <a href="tel:9599194171" class="text-sm xl:text-md text-tertiary">
+                            +91 9599-194-171
+                        </a>
+                    </li>
+                    <li>
+                        <a href="mailto:theaurahotelbanquets@gmail.com" class="text-sm xl:text-md text-tertiary">
+                            theaurahotelbanquets@gmail.com
+                        </a>
+                    </li>
+                </ul>
             </div>
         </div>
-        <div class="p-2">
-            <h3 class="text-lg font-semibold pb-1">Event Celebrated</h3>
-            <p class="text-justify">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ullam fugit, id omnis
-                ratione repellat nisi. Dicta quaerat minima, tempora dolorem non quisquam atque aliquam dolore. Esse,
-                nihil amet?</p>
+        <div class="lg:mx-25 border-t-1 border-white my-1 text-primary text-center py-4 lg:text-xs xl:text-lg">
+            <p>Copyright © 2025. All rights reserved. Powered by RANTechnology</p>
         </div>
+    </footer>
 
-    </div>
+    <script src="js/header.js"></script>
 </body>
-<img src="assets/THE AURA FL-01.jpg" alt="">
 
 </html>
