@@ -55,10 +55,32 @@ const mobileNav = () => {
 // gallery 
 const buttons = document.querySelectorAll('.btn-category');
 const imgArray = [
-    { "data-category": "rooms", "src": "../assets/img/MUKE0946.JPG" },
-    { "data-category": "pool", "src": "../assets/img/MUKE1043.JPG" },
-    { "data-category": "indoor", "src": "../assets/img/MUKE1041.JPG" },
-    { "data-category": "outdoor", "src": "../assets/img/MUKE1039.JPG" }
+    { "data-category": "rooms", "src": "https://res.cloudinary.com/di2oizyaa/image/upload/v1749798373/THE_AURA_FL-01_y623r5.png" },
+    { "data-category": "pool", "src": "" },
+    { "data-category": "indoor", "src": "https://res.cloudinary.com/di2oizyaa/image/upload/v1749799224/MUKE1007_tpshkp.jpg" },
+    { "data-category": "outdoor", "src": "https://res.cloudinary.com/di2oizyaa/image/upload/v1749797935/wmk3nqs3ftvejwhewg5v.jpg" },
+
+    { "data-category": "rooms", "src": "https://res.cloudinary.com/di2oizyaa/image/upload/v1749799051/MUKE0988_epaxmf.jpg" },
+    { "data-category": "pool", "src": "" },
+    { "data-category": "indoor", "src": "https://res.cloudinary.com/di2oizyaa/image/upload/v1749799646/MUKE1043_hglb0r.jpg" },
+    { "data-category": "outdoor", "src": "https://res.cloudinary.com/di2oizyaa/image/upload/v1749799041/MUKE0962_hemd16.jpg" },
+
+    { "data-category": "rooms", "src": "https://res.cloudinary.com/di2oizyaa/image/upload/v1749799051/MUKE0983_qgexhb.jpg" },
+    { "data-category": "pool", "src": "" },
+    { "data-category": "indoor", "src": "https://res.cloudinary.com/di2oizyaa/image/upload/v1749799319/MUKE1013_bouhlx.jpg" },
+    { "data-category": "outdoor", "src": "https://res.cloudinary.com/di2oizyaa/image/upload/v1749799043/MUKE0973_q5cfoe.jpg" },
+
+    { "data-category": "rooms", "src": "https://res.cloudinary.com/di2oizyaa/image/upload/v1749799256/MUKE1032_u7tchl.jpg" },
+    { "data-category": "pool", "src": "" },
+    { "data-category": "indoor", "src": "https://res.cloudinary.com/di2oizyaa/image/upload/v1749799293/MUKE1041_pnjxxy.jpg" },
+    { "data-category": "outdoor", "src": "https://res.cloudinary.com/di2oizyaa/image/upload/v1749799046/MUKE0975_wrlljz.jpg" },
+
+    { "data-category": "rooms", "src": "https://res.cloudinary.com/di2oizyaa/image/upload/v1749799054/MUKE0996_jpdh3w.jpg" },
+    { "data-category": "pool", "src": "" },
+    { "data-category": "indoor", "src": "https://res.cloudinary.com/di2oizyaa/image/upload/v1749799177/MUKE1005_vbzm8n.jpg" },
+    { "data-category": "outdoor", "src": "https://res.cloudinary.com/di2oizyaa/image/upload/v1749798932/1_dvgqwn.jpg" },
+
+    { "data-category": "indoor", "src": "https://res.cloudinary.com/di2oizyaa/image/upload/v1749797853/rtacweylzids6l3hkmhg.jpg" },
 ];
 
 // Generate gallery items dynamically
@@ -69,7 +91,8 @@ const generateGallery = () => {
             <img src="${el["src"]}" alt="${generateAltText(el["data-category"])}" class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
         </div>`
     ));
-    gallery.innerHTML = array.join('');
+    console.log(array.join(''))
+    // gallery.innerHTML = array.join('');
 };
 
 // Helper function to generate alt text
@@ -105,36 +128,36 @@ buttons.forEach(button => {
 // testimonial 
 const testimonialArray = [
     {
-        src: "../assets/THE AURA FL-01.jpg",
+        src: "https://res.cloudinary.com/di2oizyaa/image/upload/v1749798372/THE_AURA_FL-01_czgosu.jpg",
         review: "The service was outstanding, and the venue was beyond our expectations. Thank you for making our day unforgettable!",
         name: "Emily R.",
         event: "Wedding Reception"
     },
     {
-        src: "../assets/THE AURA FL-01.jpg",
+        src: "https://res.cloudinary.com/di2oizyaa/image/upload/v1749798372/THE_AURA_FL-01_czgosu.jpg",
         review: "We had an amazing corporate event here. The team was professional and ensured everything ran smoothly.",
         name: "Michael T.",
         event: "Corporate Retreat"
     },
     {
-        src: "../assets/THE AURA FL-01.jpg",
+        src: "https://res.cloudinary.com/di2oizyaa/image/upload/v1749798372/THE_AURA_FL-01_czgosu.jpg",
         review: "From the stunning decor to the delicious catering, every detail was perfect. A truly exceptional experience.",
         name: "David G.",
         event: "Charity Gala"
     },{
-        src: "../assets/THE AURA FL-01.jpg",
+        src: "https://res.cloudinary.com/di2oizyaa/image/upload/v1749798372/THE_AURA_FL-01_czgosu.jpg",
         review: "The service was outstanding, and the venue was beyond our expectations. Thank you for making our day unforgettable!",
         name: "Emily R.",
         event: "Wedding Reception"
     },
     {
-        src: "../assets/THE AURA FL-01.jpg",
+        src: "https://res.cloudinary.com/di2oizyaa/image/upload/v1749798372/THE_AURA_FL-01_czgosu.jpg",
         review: "The venue was beautifully decorated, and the staff was incredibly accommodating. Highly recommended!",
         name: "Sophie L.",
         event: "Anniversary Party"
     },
     {
-        src: "../assets/THE AURA FL-01.jpg",
+        src: "https://res.cloudinary.com/di2oizyaa/image/upload/v1749798372/THE_AURA_FL-01_czgosu.jpg",
         review: "From the stunning decor to the delicious catering, every detail was perfect. A truly exceptional experience.",
         name: "David G.",
         event: "Charity Gala"

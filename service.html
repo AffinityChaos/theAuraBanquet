@@ -5,6 +5,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>The Aura Banquet & Resort</title>
+    <!-- favicon -->
+    <link rel="icon" href="assets/icons/favicon-32x32.png" sizes="32x32">
+    <link rel="icon" href="assets/icons/favicon-48x48.png" sizes="48x48">
+    <link rel="icon" href="assets/icons/favicon-96x96.png" sizes="96x96"/>
+    <link rel="apple-touch-icon" href="assets/icons/apple-icon-120x120.png" sizes="120x120">
+    <link rel="apple-touch-icon" href="assets/icons/apple-icon-152x152.png" sizes="152x152"/>
+
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
@@ -32,7 +39,7 @@
     <header class="shadow-md shadow-gray-100 w-full primary" id="header">
         <div class="flex  lg:mx-25 justify-between gap-x-6 items-center py-3">
             <div class="mx-2">
-                <a href="index.html"><img src="assets/THE AURA FL-01.png" alt="" class="w-24 lg:w-18 xl:w-24"></a>
+                <a href="index.html"><img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749798373/THE_AURA_FL-01_y623r5.png" alt="" class="w-24 lg:w-18 xl:w-24"></a>
             </div>
             <div class="block lg:hidden mx-2">
                 <button onclick="mobileNav()"
@@ -44,7 +51,7 @@
                 </button>
 
             </div>
-            <nav class="absolute lg:static top-24 w-full lg:w-fit lg:rounded-full navbar-show" id="navbar">
+            <nav class="absolute lg:static top-24 w-full lg:w-fit lg:rounded-full navbar-show z-40" id="navbar">
                 <ul
                     class="w-full lg:py-0 px-0 mx-2 lg:mx-0 lg:flex gap-x-6 lg:gap-x-0 text-primary nav-list mt-3 lg:mt-0">
                     <li class="nav-item border-b lg:border-0"><a href="index.html"
@@ -108,11 +115,11 @@
         </div>
     </header>
     <!-- Hero Section -->
-    <div class="w-full h-[36vh] lg:h-[100vh] primary">
+    <div class="w-full h-[36vh] lg:h-[100vh] primary relative hero">
         <div class="w-full h-full">
-            <img src="assets/img/MUKE1010.JPG" alt="" class="w-full h-full">
+            <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749798615/MUKE1010_nroanz.jpg" alt="" class="w-full h-full">
         </div>
-        <div class="absolute z-10 w-[90%] lg:w-[40%] p-4 lg:p-24 rounded-xl shadow-xl shadow-green-950 bottom-5 lg:bottom-30 left-4 lg:left-40 bg-black/40 flex items-center justify-center lg:items-start flex-col">
+        <div class="absolute z-10 w-[90%] lg:w-[40%] p-4 lg:p-24 rounded-xl bottom-5 shadow-sm shadow-gray-50 lg:bottom-30 left-4 lg:left-28 bg-black/40 flex items-center justify-center lg:items-start flex-col">
             <h1 class="text-hover text-4xl font-bold pb-1 lg:pb-5 font-family-secondary text-primary">Our Services</h1>
             <ul class="flex flex-row gap-1">
                 <li class="text-lg text-primary">Home</li>
@@ -121,6 +128,9 @@
             </ul>
         </div>
     </div>
+
+    
+
     <!-- Services section -->
         <div class="lg:px-25 py-10 lg:py-14 xl:py-20 primary-light font-family-primary px-2">
             <h2 class="text-4xl font-bold text-hover font-family-secondary">Our Services</h2>
@@ -273,7 +283,7 @@
         <div class="lg:mx-25 flex flex-col lg:flex-row py-2 lg:py-12">
             <div class="w-full lg:w-60 xl:w-80 h-fit ">
                 <a href="index.html" class="w-full block mx-auto lg:mx-0 px-3 lg:px-2"><img
-                        src="assets/THE AURA FL-01.png" alt="" class="w-40 lg:w-30 xl:w-42"></a>
+                        src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749798373/THE_AURA_FL-01_y623r5.png" alt="" class="w-40 lg:w-30 xl:w-42"></a>
                 <!-- contact details -->
                 <ul class="hidden lg:flex w-48 px-2 py-2 text-primary gap-x-1 my-1">
                     <li class="w-8 h-8 shadow rounded-full  mx-1.2 shadow-green-300 ">
@@ -306,20 +316,20 @@
                             class="text-primary text-tertiary font-family-primary py-1 lg:text-sm xl:text-lg">Home</a>
                     </li>
                     <li>
-                        <a href="#"
+                        <a href="about.html"
                             class="text-primary text-tertiary font-family-primary py-1 lg:text-sm xl:text-lg">About
                             Us</a>
                     </li>
                     <li>
-                        <a href="#"
+                        <a href="service.html"
                             class="text-primary text-tertiary font-family-primary py-1 lg:text-sm xl:text-lg">Services</a>
                     </li>
                     <li>
-                        <a href="#"
+                        <a href="gallery.html"
                             class="text-primary text-tertiary font-family-primary py-1 lg:text-sm xl:text-lg">Gallery</a>
                     </li>
                     <li>
-                        <a href="#"
+                        <a href="contact.html"
                             class="text-primary text-tertiary font-family-primary py-1 lg:text-sm xl:text-lg">Contact
                             Us</a>
                     </li>
