@@ -19,878 +19,928 @@
 </head>
 
 <body id="body">
+    <!-- Preloader -->
+    <div id="preloader"
+        class="fixed top-0 left-0 w-full h-full bg-gradient-to-br from-gray-800 to-gray-900 flex flex-col items-center justify-center z-50">
+        <div class="text-center">
+            <!-- Logo Reveal -->
+            <img src="assets/THE AURA FL-01.png" alt="" class="w-45">
+        </div>
+        <!-- Custom Loading Text -->
+            <h1 id="dynamic-text" class="mt-6 text-gray-200 text-lg font-semibold"></h1>
+    </div>
 
-    <div
-        class="hidden lg:block fixed z-50 rounded-full lg:w-12 lg:h-12 xl:w-14 xl:h-14 shadow-md shadow-gray-100 lg:top-40 xl:top-50 right-8 overflow-hideen">
-        <a href="https://wa.me/919999749921?text=Hello%20I%27m%20interested%20in%20booking%20the%20banquet%20hall."
-            class="w-full h-full flex items-center justify-center lg:text-2xl xl:text-4xl bg-green-800 rounded-full text-primary text-tertiary">
-            <i class="fa-brands fa-whatsapp">
-            </i>
-        </a>
-    </div>
-    <div
-        class="hidden lg:block fixed z-50 rounded-full lg:w-12 lg:h-12 xl:w-14 xl:h-14 shadow-md shadow-green-300 lg:top-25 xl:top-30 right-8">
-        <a href="tel:9599194171"
-            class="w-full h-full flex items-center justify-center xl:text-3xl lg:text-2xl bg-green-800 rounded-full text-primary text-tertiary">
-            <i class="fa-solid fa-phone">
-            </i>
-        </a>
-    </div>
-    <header class="shadow-md shadow-gray-100 w-full primary" id="header">
-        <div class="flex  lg:mx-25 justify-between gap-x-6 items-center py-3">
-            <div class="mx-2">
-                <a href="index.html"><img
-                        src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749798373/THE_AURA_FL-01_y623r5.png"
-                        alt="" class="w-24 lg:w-18 xl:w-24"></a>
-            </div>
-            <div class="block lg:hidden mx-2">
-                <button onclick="mobileNav()"
-                    class="hamburger-menu flex flex-col justify-center items-center gap-y-1 p-2" id="hamburger-btn">
-                    <!-- <span class="line w-8 h-1 burger rounded transition-transform duration-300"></span>
+    <!-- Main Content -->
+    <div class="main-content hidden opacity-0">
+        <!-- Add your page content here -->
+        <div
+            class="hidden lg:block fixed z-50 rounded-full lg:w-12 lg:h-12 xl:w-14 xl:h-14 shadow-md shadow-gray-100 lg:top-40 xl:top-50 right-8 overflow-hideen">
+            <a href="https://wa.me/919999749921?text=Hello%20I%27m%20interested%20in%20booking%20the%20banquet%20hall."
+                class="w-full h-full flex items-center justify-center lg:text-2xl xl:text-4xl bg-green-800 rounded-full text-primary text-tertiary">
+                <i class="fa-brands fa-whatsapp">
+                </i>
+            </a>
+        </div>
+        <div
+            class="hidden lg:block fixed z-50 rounded-full lg:w-12 lg:h-12 xl:w-14 xl:h-14 shadow-md shadow-green-300 lg:top-25 xl:top-30 right-8">
+            <a href="tel:9599194171"
+                class="w-full h-full flex items-center justify-center xl:text-3xl lg:text-2xl bg-green-800 rounded-full text-primary text-tertiary">
+                <i class="fa-solid fa-phone">
+                </i>
+            </a>
+        </div>
+        <header class="shadow-md shadow-gray-100 w-full primary" id="header">
+            <div class="flex  lg:mx-25 justify-between gap-x-6 items-center py-3">
+                <div class="mx-2">
+                    <a href="index.html"><img
+                            src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749798373/THE_AURA_FL-01_y623r5.png"
+                            alt="" class="w-24 lg:w-18 xl:w-24"></a>
+                </div>
+                <div class="block lg:hidden mx-2">
+                    <button onclick="mobileNav()"
+                        class="hamburger-menu flex flex-col justify-center items-center gap-y-1 p-2" id="hamburger-btn">
+                        <!-- <span class="line w-8 h-1 burger rounded transition-transform duration-300"></span>
                     <span class="line w-8 h-1 burger rounded transition-transform duration-300"></span>
                     <span class="line w-8 h-1 burger rounded transition-transform duration-300"></span> -->
-                    <i class="fa-solid fa-bars text-3xl text-primary"></i>
-                </button>
+                        <i class="fa-solid fa-bars text-3xl text-primary"></i>
+                    </button>
 
-            </div>
-            <nav class="absolute lg:static top-24 w-full lg:w-fit lg:rounded-full navbar-show z-40" id="navbar">
-                <ul
-                    class="w-full lg:py-0 px-0 mx-2 lg:mx-0 lg:flex gap-x-6 lg:gap-x-0 text-primary nav-list mt-3 lg:mt-0">
-                    <li class="nav-item border-b lg:border-0"><a href="index.html"
-                            class="w-full lg:w-30 xl:w-36 text-xl lg:text-sm xl:text-lg text-tertiary active font-semibold font-family-primary px-1 lg:px-4 lg:text-center py-2 inline-block rounded">Home</a>
-                    </li>
-                    <li class="nav-item border-b lg:border-0"><a href="about.html"
-                            class="w-full lg:w-30 xl:w-36 text-xl lg:text-sm xl:text-lg text-tertiary font-semibold font-family-primary px-1 lg:px-4 lg:text-center py-2 inline-block">About
-                            Us</a></li>
-                    <li class="nav-item border-b lg:border-0"><a href="service.html"
-                            class="w-full lg:w-30 xl:w-36 text-xl lg:text-sm xl:text-lg text-tertiary font-semibold font-family-primary px-1 lg:px-4 lg:text-center py-2 inline-block">Services</a>
-                    </li>
-                    <li class="nav-item border-b lg:border-0"><a href="gallery.html"
-                            class="w-full lg:w-30 xl:w-36 text-xl lg:text-sm xl:text-lg text-tertiary font-semibold font-family-primary px-1 lg:px-4 lg:text-center py-2 inline-block">Gallery</a>
-                    </li>
-                    <li class="nav-item border-b lg:border-0 "><a href="contact.html"
-                            class="w-full lg:w-30 xl:w-36 text-xl lg:text-sm xl:text-lg text-tertiary font-semibold font-family-primary px-1 lg:px-4 lg:text-center py-2 inline-block">Contact
-                            Us</a></li>
-                </ul>
+                </div>
+                <nav class="absolute lg:static top-24 w-full lg:w-fit lg:rounded-full navbar-show z-40" id="navbar">
+                    <ul
+                        class="w-full lg:py-0 px-0 mx-2 lg:mx-0 lg:flex gap-x-6 lg:gap-x-0 text-primary nav-list mt-3 lg:mt-0">
+                        <li class="nav-item border-b lg:border-0"><a href="index.html"
+                                class="w-full lg:w-30 xl:w-36 text-xl lg:text-sm xl:text-lg text-tertiary active font-semibold font-family-primary px-1 lg:px-4 lg:text-center py-2 inline-block rounded">Home</a>
+                        </li>
+                        <li class="nav-item border-b lg:border-0"><a href="about.html"
+                                class="w-full lg:w-30 xl:w-36 text-xl lg:text-sm xl:text-lg text-tertiary font-semibold font-family-primary px-1 lg:px-4 lg:text-center py-2 inline-block">About
+                                Us</a></li>
+                        <li class="nav-item border-b lg:border-0"><a href="service.html"
+                                class="w-full lg:w-30 xl:w-36 text-xl lg:text-sm xl:text-lg text-tertiary font-semibold font-family-primary px-1 lg:px-4 lg:text-center py-2 inline-block">Services</a>
+                        </li>
+                        <li class="nav-item border-b lg:border-0"><a href="gallery.html"
+                                class="w-full lg:w-30 xl:w-36 text-xl lg:text-sm xl:text-lg text-tertiary font-semibold font-family-primary px-1 lg:px-4 lg:text-center py-2 inline-block">Gallery</a>
+                        </li>
+                        <li class="nav-item border-b lg:border-0 "><a href="contact.html"
+                                class="w-full lg:w-30 xl:w-36 text-xl lg:text-sm xl:text-lg text-tertiary font-semibold font-family-primary px-1 lg:px-4 lg:text-center py-2 inline-block">Contact
+                                Us</a></li>
+                    </ul>
 
 
-                <ul class="flex lg:hidden p-2 text-primary my-2">
+                    <ul class="flex lg:hidden p-2 text-primary my-2">
 
-                    <li class="w-8 h-8  shadow rounded-full  mx-1.2">
-                        <a href="www.facebook.com/theaurahotels"
-                            class="w-full h-full flex items-center justify-center text-tertiary">
-                            <i class="fa-brands fa-facebook text-xl "></i>
-                        </a>
-                    </li>
-                    <li class="w-8 h-8 shadow rounded-full  mx-1.2">
-                        <a href="www.instagram.com/theaura_hotels"
-                            class="w-full h-full flex items-center justify-center text-tertiary">
-                            <i class="fa-brands fa-instagram text-xl"></i>
-                        </a>
-                    </li>
-                    <li class="w-8 h-8 shadow rounded-full  mx-1.2">
-                        <a href="www.youtube.com/@TheAuraHotels"
-                            class="w-full h-full flex items-center justify-center text-tertiary">
-                            <i class="fa-brands fa-youtube text-xl"></i>
-                        </a>
-                    </li>
-                </ul>
-
-                <ul class="px-4 text-primary lg:hidden py-2 mb-3 lg:mb-0">
-                    <li>
-                        Near Supertech Capetown, Sector 74, Noida, Uttar Pradesh 201304
-                    </li>
-                    <li>
-                        <a href="tel:9599194171" class="flex items-center gap-1 font-semibold">
-                            <i class="fa-solid fa-phone text-hover text-lg"> :</i> +91 9599-194-171
-                        </a>
-                    </li>
-                    <li>
-                        <a href="mailto:theaurahotelbanquets@gmail.com" class="flex items-center gap-1 font-semibold">
-                            <i class="fa-regular fa-envelope text-hover text-lg"> <strong>:</strong></i>
-                            theaurahotelbanquets@gmail.com
-                        </a>
-                    </li>
-
-                </ul>
-            </nav>
-        </div>
-    </header>
-
-    <!-- main -->
-    <section class="shadow-md shadow-gray-100 ">
-        <!-- hero section -->
-        <!-- Slider main container -->
-        <div class="swiper hero-swiper w-full h-[36vh] lg:h-[100vh] primary">
-            <!-- Additional required wrapper -->
-            <div class="swiper-wrapper w-full">
-                <!-- Slides -->
-                <div class="swiper-slide shadow-md shadow-white hero ">
-                    <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749797935/wmk3nqs3ftvejwhewg5v.jpg"
-                        alt="">
-                    <div
-                        class="hidden absolute z-10 w-[90%] lg:w-[52%] p-4 lg:p-12 xl:p-24 rounded-xl bottom-5 shadow-sm shadow-gray-50 lg:bottom-30 left-4 lg:left-28 bg-black/40 lg:flex items-center justify-center lg:items-start flex-col">
-                        <h1 class="text-hover text-lg lg:text-4xl font-bold pb-5 font-family-secondary text-primary">
-                            Creating Memories Since 1990</h1>
-                        <p class="text-white text-sm lg:text-xl">With decades of expertise, <strong> The Aura Banquet &
-                                Resort</strong> has been the destination for elegance, luxury, and unparalleled
-                            hospitality.</p>
-                        <div class="mt-5">
-                            <a href="service.html"
-                                class=" cursor-pointer text-xs lg:text-sm font-bold hover:bg-black/90 text-hover bg-white  text-tertiary transition-all-100 inline-block px-6 py-4 lg:py-3 xl:py-4 rounded-lg">Explore
-                                Our Services</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="swiper-slide shadow-md shadow-white hero ">
-                    <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749798225/MUKE1003_iwrkzr.jpg" alt="">
-                    <div
-                        class="hidden absolute z-10 w-[90%] lg:w-[56%] p-4 lg:p-12 xl:p-24 rounded-xl bottom-5 shadow-sm shadow-gray-50 lg:bottom-30 left-4 lg:left-28 bg-black/40 lg:flex items-center justify-center lg:items-start flex-col">
-                        <h1 class="text-hover text-lg lg:text-4xl font-bold pb-5 font-family-secondary text-primary">
-                            Where Elegance Meets Celebration</h1>
-                        <p class="text-white text-sm lg:text-xl">Transforming every occasion into an unforgettable
-                            experience with luxurious venues, bespoke services, and timeless charm.</p>
-                        <div class="mt-6">
-                            <a href="contact.html"
-                                class=" cursor-pointer text-xs lg:text-sm font-bold hover:bg-black/90 text-hover bg-white  text-tertiary transition-all-100 inline-block px-6 py-4 lg:py-3 xl:py-4 rounded-lg">Plan
-                                Your Event Now</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="swiper-slide shadow-md shadow-white hero ">
-                    <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749797977/wuoktys57dirc3gxwqxi.jpg"
-                        alt="">
-                    <div
-                        class="hidden absolute z-10 w-[90%] lg:w-[52%] p-4 lg:p-12 xl:p-24 rounded-xl bottom-5 shadow-sm shadow-gray-50 lg:bottom-30 left-4 lg:left-28 bg-black/40 lg:flex items-center justify-center lg:items-start flex-col">
-                        <h1 class="text-hover text-lg lg:text-4xl font-bold pb-5 font-family-secondary text-primary">Get
-                            in Touch with Us</h1>
-                        <p class="text-white text-sm lg:text-xl">We’re here to make your special moments unforgettable.
-                            Reach out to us for inquiries, bookings, or assistance!</p>
-                        <div class="mt-6">
-                            <a href="contact.html"
-                                class=" cursor-pointer text-xs lg:text-sm font-bold hover:bg-black/90 text-hover bg-white  text-tertiary transition-all-100 inline-block px-6 py-4 lg:py-3 xl:py-4 shadow-md rounded-lg">Enquire
-                                Now</a>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-            <!-- If we need pagination -->
-            <div class="swiper-pagination"></div>
-
-            <!-- If we need navigation buttons -->
-            <div class="swiper-button-prev w-30 h-30 rounded-full border bg-black/60 text-primary overflow-hideen">
-            </div>
-            <div class="swiper-button-next w-30 h-30 rounded-full border bg-black/60 text-primary overflow-hideen">
-            </div>
-        </div>
-
-        <!-- about Us -->
-
-        <section id="about-us" class="lg:px-25 py-10 lg:py-18 xl:py-20 font-family-primary px-2">
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div>
-                    <div class="mb-8">
-                        <h2 class="text-4xl font-bold text-hover font-family-secondary mb-4">About Us</h2>
-                        <p class="text-gray-700 leading-relaxed lg:text-sm xl:text-lg xl:mr-40 lg:mr-20">Welcome to Aura
-                            Banquet & Resort– where
-                            cherished memories are made. We specialize in creating enchanting spaces for all your life's
-                            special moments, from elegant weddings to corporate events.</p>
-                    </div>
-                    <div class="lg:hidden shadow-lg shadow-green-950 rounded-lg overflow-hideen object-cover p-1 mb-8">
-                        <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749797791/rd1op9nyutt3sf3pqsk1.jpg"
-                            alt="" class="w-full h-full rounded-lg">
-                    </div>
-                    <!-- History and Experience -->
-                    <div class="grid sm:grid-cols-1 md:grid-cols-2 gap-4 mr-6 ml-2 lg:ml-0">
-                        <div class="flex flex-row my-2 gap-x-6">
-                            <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749797359/hgamcpypoficmffbo2eb.png"
-                                alt="" class="w-16 h-16">
-                            <div>
-                                <h3 class="text-xl font-semibold text-hover my-1"> 500 sq. ft.</h3>
-                                <p class="text-xs font-bold text-primary">Square Feet Area</p>
-                            </div>
-                        </div>
-                        <div class="flex flex-row  my-2 gap-x-6">
-                            <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749797364/e4p0y0habh5rke1yr3yz.png"
-                                alt="" class="w-16 h-16">
-                            <div>
-                                <h3 class="text-xl font-semibold text-hover my-1">40+</h3>
-                                <p class="text-xs font-bold text-primary">Years of Experience</p>
-                            </div>
-                        </div>
-                        <div class="flex flex-row gap-x-6">
-                            <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749797364/cqj6shb23p20ahpsoyde.png"
-                                alt="" class="w-16 h-16">
-                            <div>
-                                <h3 class="text-xl font-semibold text-hover my-1">300+ </h3>
-                                <p class="text-xs font-bold text-primary">Ceremonies Hosted</p>
-                            </div>
-                        </div>
-                        <div class="flex flex-row gap-x-6">
-                            <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749797360/loklot7lurs7sfyjeum9.png"
-                                alt="" class="w-16 h-16">
-                            <div>
-                                <h3 class="text-xl font-semibold text-hover my-1">Up to 1,000</h3>
-                                <p class="text-xs font-bold text-primary">Guest Capacity</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="mt-10">
-                        <a href="about.html"
-                            class="cursor-pointer primary text-white px-6 py-4 lg:px-4 text-sm lg:py-3 rounded-lg font-semibold shadow-md text-tertiary">Read
-                            More</a>
-                    </div>
-                </div>
-                <div class="hidden lg:block shadow-lg shadow-green-950 rounded-lg overflow-hideen object-cover p-1">
-                    <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749797791/rd1op9nyutt3sf3pqsk1.jpg"
-                        alt="" class="w-full h-full rounded-lg">
-                </div>
-            </div>
-
-        </section>
-        <!-- why choose us -->
-        <div class="lg:px-25 py-10 lg:py-18 xl:py-20 primary-light font-family-primary px-2">
-            <h2 class="text-4xl font-bold text-hover font-family-secondary">Why Choose Us ?</h2>
-            <p class="text-primary text-semibold text-sm xl:text-lg lg:w-[50%] p-2">At The Aura Banquet & Resort, we
-                ensure your events are as
-                extraordinary as you envision them.</p>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4  my-6 mt-10">
-                <div class="p-6 border-r-0 lg:border-r border-b bg-secondary text-primary">
-                    <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749797353/gsmklnbph4uv4bpeobnf.png"
-                        alt="" class="w-24 h-24 mb-2">
-                    <h3 class="text-2xl lg:text-lg xl:text-2xl font-semibold mb-2 text-hover">Elegant Venue Design</h3>
-                    <p>Luxurious interiors and customizable themes tailored to your needs.</p>
-                </div>
-                <div class="p-6 border-r-0 lg:border-r border-b bg-secondary text-primary">
-                    <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749797353/p5xxvz2zq4mmcxd1echn.png"
-                        alt="" class="w-24 h-24 mb-2">
-                    <h3 class="text-2xl lg:text-lg xl:text-2xl font-semibold mb-2 text-hover">Exceptional Hospitality
-                    </h3>
-                    <p>Our trained staff and event managers ensure a seamless experience.</p>
-                </div>
-                <div class="p-6 border-r-0 lg:border-l-0 xl:border-l-0 xl:border-r border-b bg-secondary text-primary">
-                    <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749797353/ewewoikyeesodpcgfwzx.png"
-                        alt="" class="w-24 h-24 mb-2">
-                    <h3 class="text-2xl lg:text-lg xl:text-2xl font-semibold mb-2 text-hover">Comprehensive Services
-                    </h3>
-                    <p>From catering to decor, we cover every aspect to make your event unforgettable.</p>
-                </div>
-                <div class="p-6 lg:border-r xl:border-r-0 xl:border-l border-b bg-secondary text-primary">
-                    <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749797353/lrnqjkpi6mfgspdmu3g6.png"
-                        alt="" class="w-24 h-24 mb-2">
-                    <h3 class="text-2xl lg:text-lg xl:text-2xl font-semibold mb-2 text-hover">Luxurious Rooms</h3>
-                    <p>Relax in our elegantly designed rooms for a perfect getaway.</p>
-                </div>
-                <div class="p-6 border-r-0 lg:border-r border-b xl:border-b-0 bg-secondary text-primary">
-                    <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749797353/vegb8jxzcswvw0fufymx.png"
-                        alt="" class="w-24 h-24 mb-2">
-                    <h3 class="text-2xl lg:text-lg xl:text-2xl font-semibold mb-2 text-hover">Scenic Swimming Pool</h3>
-                    <p>Host poolside parties or unwind with a stunning view.</p>
-                </div>
-                <div
-                    class="p-6 border-r-0 lg:border-l-0 xl:border-l-0 xl:border-r border-b xl:border-b-0 bg-secondary text-primary">
-                    <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749797354/kaqv0ix7ukprox14xxam.png"
-                        alt="" class="w-24 h-24 mb-2">
-                    <h3 class="text-2xl lg:text-lg xl:text-2xl font-semibold mb-2 text-hover">Outdoor Spaces</h3>
-                    <p>Celebrate under the open sky in our lush, green venues.</p>
-                </div>
-                <div class="p-6 lg:border-r bg-secondary text-primary">
-                    <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749797354/ff9mbapvdm5txragawze.png"
-                        alt="" class="w-24 h-24 mb-2">
-                    <h3 class="text-2xl lg:text-lg xl:text-2xl font-semibold mb-2 text-hover">Indoor Spaces</h3>
-                    <p>Elegant halls designed to host unforgettable events.</p>
-                </div>
-                <div class="p-6 lg:border-r xl:border-r-0 bg-secondary text-primary">
-                    <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749797354/d9jfn81vv9bwxhpkcyxz.png"
-                        alt="" class="w-24 h-24 mb-2">
-                    <h3 class="text-2xl lg:text-lg xl:text-2xl font-semibold mb-2 text-hover">Ample Parking Facilities
-                    </h3>
-                    <p>Ample parking space ensures convenience and ease for all your guests.</p>
-                </div>
-            </div>
-
-        </div>
-        <!-- parallax -->
-        <div
-            class="hidden lg:flex parallax w-full h-[30vh] lg:h-[90vh] relative items-center justify-start lg:px-25 border border-red-400">
-            <div
-                class=" lg:block bg-black/30 lg:bg-black/50  w-[80%] mx-auto p-3 lg:py-12 lg:px-14 xl:py-16 xl:px-20 rounded-lg shadow-lg">
-                <h2 class="text-md lg:text-xl xl:text-3xl font-bold text-secondary font-family-primary leading-snug">
-                    Book Your Dream Event Today
-                </h2>
-                <p class="text-sm lg:text-xl xl:text-2xl text-white mt-2 lg:mt-4">
-                    Spaces are filling fast – contact us now to secure your date!
-                </p>
-                <div class="flex mt-2 lg:mt-4">
-                    <a href="contact.html"
-                        class="primary text-white px-6 py-4 rounded-lg font-semibold shadow-md text-tertiary">
-                        Book Now
-                    </a>
-                </div>
-            </div>
-        </div>
-        <!-- Services section -->
-        <div class="lg:px-25 py-10 lg:py-18 xl:py-20 primary-light font-family-primary px-2">
-            <h2 class="text-4xl font-bold text-hover font-family-secondary">Our Services</h2>
-            <p class="text-primary text-semibold text-sm xl:text-lg lg:w-[50%] p-2">Discover the exclusive services we
-                offer to make your events extraordinary.</p>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 lg:gap-10 xl:gap-16 mt-10">
-                <!-- Card 1: Event Hosting -->
-                <div class="group perspective">
-                    <div
-                        class="relative w-90 h-96 lg:w-70 lg:h-80 xl:w-90 xl:h-96 mx-auto transition-transform duration-500 transform-style-preserve group-hover:rotate-y-180 shadow-lg shadow-green-950">
-                        <!-- Front Side -->
-                        <div
-                            class="absolute w-full h-full backface-hidden bg-white shadow-lg flex flex-col items-center justify-center rounded-lg">
-                            <img src="assets/services/s1.png" alt="">
-                            <h3 class="text-lg font-bold text-hover">Event Hosting</h3>
-                        </div>
-                        <!-- Back Side -->
-                        <div
-                            class="absolute w-full h-full backface-hidden primary text-white shadow-lg flex items-center justify-center rotate-y-180 rounded-lg ">
-                            <ul class="flex flex-col gap-y-2 text-lg list-disc">
-                                <li>Weddings</li>
-                                <li>Corporate Events</li>
-                                <li>Birthday Parties</li>
-                                <li>Anniversaries</li>
-                                <li>Social Gatherings</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Card 2: Venue Features -->
-                <div class="group perspective">
-                    <div
-                        class="relative w-90 h-96 lg:w-70 lg:h-80 xl:w-90 xl:h-96 mx-auto transition-transform duration-500 transform-style-preserve group-hover:rotate-y-180 shadow-lg shadow-green-950">
-                        <!-- Front Side -->
-                        <div
-                            class="absolute w-full h-full backface-hidden bg-white shadow-lg flex flex-col items-center justify-center rounded-lg">
-                            <img src="assets/services/s2.png" alt="">
-                            <h3 class="text-lg font-bold text-hover">Venue Features</h3>
-                        </div>
-                        <!-- Back Side -->
-                        <div
-                            class="absolute w-full h-full backface-hidden primary text-white shadow-lg flex items-center justify-center rotate-y-180 rounded-lg">
-                            <ul class="flex flex-col gap-y-2 text-lg list-disc mx-2">
-                                <li>Grand Ballroom</li>
-                                <li>Outdoor Lawn</li>
-                                <li>Swimming Pool Area</li>
-                                <li>Themed Décor Options</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Card 3: Catering Services -->
-                <div class="group perspective">
-                    <div
-                        class="relative w-90 h-96 lg:w-70 lg:h-80 xl:w-90 xl:h-96 mx-auto transition-transform duration-500 transform-style-preserve group-hover:rotate-y-180 shadow-lg shadow-green-950">
-                        <!-- Front Side -->
-                        <div
-                            class="absolute w-full h-full backface-hidden bg-white shadow-lg flex flex-col items-center justify-center rounded-lg">
-                            <img src="assets/services/s3.png" alt="">
-                            <h3 class="text-lg font-bold text-hover">Catering Services</h3>
-                        </div>
-                        <!-- Back Side -->
-                        <div
-                            class="absolute w-full h-full backface-hidden primary text-white shadow-lg flex items-center justify-center rotate-y-180 rounded-lg">
-                            <ul class="flex flex-col gap-y-2 text-lg list-disc">
-                                <li>Customizable Menus</li>
-                                <li>Live Food Counters</li>
-                                <li>Bar Services</li>
-                                <li>Live Food Counters</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Card 4: On-Site Services -->
-                <div class="group perspective">
-                    <div
-                        class="relative w-90 h-96 lg:w-70 lg:h-80 xl:w-90 xl:h-96 mx-auto transition-transform duration-500 transform-style-preserve group-hover:rotate-y-180 shadow-lg shadow-green-950">
-                        <!-- Front Side -->
-                        <div
-                            class="absolute w-full h-full backface-hidden bg-white shadow-lg flex flex-col items-center justify-center rounded-lg">
-                            <img src="assets/services/s4.png" alt="">
-                            <h3 class="text-lg font-bold text-hover">On-Site Services</h3>
-                        </div>
-                        <!-- Back Side -->
-                        <div
-                            class="absolute w-full h-full backface-hidden primary text-white shadow-lg flex items-center justify-center rotate-y-180 rounded-lg">
-                            <ul class="flex flex-col gap-y-2 text-lg list-disc mx-2">
-                                <li>Event Planning </li>
-                                <li>Audio-Visual Setup</li>
-                                <li>Stage and Lighting</li>
-                                <li>Photography</li>
-                                <li>Videography</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Card 5: Premium Add-Ons -->
-                <div class="group perspective">
-                    <div
-                        class="relative w-90 h-96 lg:w-70 lg:h-80 xl:w-90 xl:h-96 mx-auto transition-transform duration-500 transform-style-preserve group-hover:rotate-y-180 shadow-lg shadow-green-950">
-                        <!-- Front Side -->
-                        <div
-                            class="absolute w-full h-full backface-hidden bg-white shadow-lg flex flex-col items-center justify-center rounded-lg">
-                            <img src="assets/services/s5.png" alt="">
-                            <h3 class="text-lg font-bold text-hover">Optional Premium Add-Ons</h3>
-                        </div>
-                        <!-- Back Side -->
-                        <div
-                            class="absolute w-full h-full backface-hidden primary text-white shadow-lg flex items-center justify-center rotate-y-180 rounded-lg">
-                            <ul class="flex flex-col gap-y-2 text-lg list-disc mx-2">
-                                <li>Luxury Car Rentals </li>
-                                <li>Spa and Wellness</li>
-                                <li>Destination Wedding</li>
-                                <li>Green Weddings</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Card 6: Guest Experience -->
-                <div class="group perspective">
-                    <div
-                        class="relative w-90 h-96 lg:w-70 lg:h-80 xl:w-90 xl:h-96 mx-auto transition-transform duration-500 transform-style-preserve group-hover:rotate-y-180 shadow-lg shadow-green-950">
-                        <!-- Front Side -->
-                        <div
-                            class="absolute w-full h-full backface-hidden bg-white shadow-lg flex flex-col items-center justify-center rounded-lg">
-                            <img src="assets/services/s6.png" alt="">
-                            <h3 class="text-lg font-bold text-hover">Guest Experience</h3>
-                        </div>
-                        <!-- Back Side -->
-                        <div
-                            class="absolute w-full h-full backface-hidden primary text-white shadow-lg flex items-center justify-center rotate-y-180 rounded-lg">
-                            <ul class="flex flex-col gap-y-2 text-lg list-disc mx-2">
-                                <li>Ample Parking with Valet</li>
-                                <li>Luxurious Accommodation</li>
-                                <li>24/7 Customer Support</li>
-                                <li>Dedicated Hospitality Team</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <!-- contact details -->
-        <div class="lg:px-25 lg:px-25 py-10 lg:py-18 xl:py-20 flex font-family-primary flex-wrap">
-
-            <div class="w-full lg:w-[50%] px-4 lg:px-12 py-5 text-primary">
-                <div class="py-2">
-                    <h3 class="text-hover text-3xl font-bold pb-5 font-family-secondary">Get In Touch</h3>
-                    <address class="lg:text-sm xl:text-md flex gap-x-2 lg:items-start"><i
-                            class="fa-solid fa-location-dot text-hover text-xl"></i>Near Supertech Capetown, Sector 74,
-                        Noida, Uttar Pradesh 201304</address>
-                    <ul class="flex flex-col my-3 gap-1 ">
-                        <li><a href="tel:9599194171" class="text-tertiary text-sm flex items-center gap-x-2"><i
-                                    class="fa-solid fa-phone text-md text-hover"></i>+91 9599-194-171</a></li>
-                        <li><a href="mailto:theaurahotelbanquets@gmail.com"
-                                class="text-tertiary text-sm flex gap-x-2 items-center"><i
-                                    class="fa-solid fa-envelope text-lg text-hover"></i>theaurahotelbanquets@gmail.com</a>
+                        <li class="w-8 h-8  shadow rounded-full  mx-1.2">
+                            <a href="www.facebook.com/theaurahotels"
+                                class="w-full h-full flex items-center justify-center text-tertiary">
+                                <i class="fa-brands fa-facebook text-xl "></i>
+                            </a>
+                        </li>
+                        <li class="w-8 h-8 shadow rounded-full  mx-1.2">
+                            <a href="www.instagram.com/theaura_hotels"
+                                class="w-full h-full flex items-center justify-center text-tertiary">
+                                <i class="fa-brands fa-instagram text-xl"></i>
+                            </a>
+                        </li>
+                        <li class="w-8 h-8 shadow rounded-full  mx-1.2">
+                            <a href="www.youtube.com/@TheAuraHotels"
+                                class="w-full h-full flex items-center justify-center text-tertiary">
+                                <i class="fa-brands fa-youtube text-xl"></i>
+                            </a>
                         </li>
                     </ul>
 
-                </div>
-                <iframe
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3503.7083602694474!2d77.3904811!3d28.578519!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cef02bf0979ed%3A0x67b77728e5301dff!2sThe%20Aura!5e0!3m2!1sen!2sin!4v1749532221057!5m2!1sen!2sin"
-                    allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-                    class="hidden w-full lg:block p-3 shadow-md shadow-gray-100 h-[330px] border rounded-xl"></iframe>
+                    <ul class="px-4 text-primary lg:hidden py-2 mb-3 lg:mb-0">
+                        <li>
+                            Near Supertech Capetown, Sector 74, Noida, Uttar Pradesh 201304
+                        </li>
+                        <li>
+                            <a href="tel:9599194171" class="flex items-center gap-1 font-semibold">
+                                <i class="fa-solid fa-phone text-hover text-lg"> :</i> +91 9599-194-171
+                            </a>
+                        </li>
+                        <li>
+                            <a href="mailto:theaurahotelbanquets@gmail.com"
+                                class="flex items-center gap-1 font-semibold">
+                                <i class="fa-regular fa-envelope text-hover text-lg"> <strong>:</strong></i>
+                                theaurahotelbanquets@gmail.com
+                            </a>
+                        </li>
+
+                    </ul>
+                </nav>
             </div>
-            <div
-                class="w-full lg:w-[50%] mx-2 lg:mx-0 shadow-lg shadow-gray-200 px-6 py-6 border rounded-xl text-primary">
-                <!-- <h3 class="text-3xl font-bold pb-5">To Enquire</h3> -->
-                <form action="">
-                    <div class="flex flex-col my-2">
-                        <label for="name" class="text-sm text-hover my-1">Name</label>
-                        <input type="text" id="name" name="Name"
-                            class="text-sm shadow-md shadow-gray-200 border px-2 py-2 lg:py-2 xl:py-3 outline-none rounded-lg" />
-                    </div>
-                    <div class="flex flex-col my-2">
-                        <label for="email" class="text-sm text-hover my-1">Email</label>
-                        <input type="email" id="email" name="Email"
-                            class="text-sm shadow-md shadow-gray-200 border px-2 py-2 lg:py-2 xl:py-3 outline-none rounded-lg">
-                    </div>
-                    <div class="flex flex-col my-2">
-                        <label for="eventType" class="text-sm text-hover my-1">Event Type</label>
-                        <select name="EventType" id="eventType"
-                            class="text-sm shadow-md shadow-gray-200 border px-2 py-2 lg:py-2 xl:py-3 outline-none rounded-lg">
-                            <option value="">--Select Event Type--</option>
-                            <option value="Commercial">Commercial Event</option>
-                        </select>
-                    </div>
-                    <div class="flex flex-col my-2">
-                        <label for="prefferedDate" class="text-sm text-hover my-1">Preferred Date</label>
-                        <input type="Date" id="prefferedDate" name="PrefferedDate"
-                            class="text-sm shadow-md shadow-gray-200 border px-2 py-2 lg:py-2 xl:py-3 outline-none rounded-lg">
-                    </div>
-                    <div class="flex flex-col my-2">
-                        <label for="msg" class="text-sm text-hover my-1">Message</label>
-                        <textarea name="Message" id="msg" rows="4"
-                            class="text-sm shadow-md shadow-gray-200 border px-2 py-2 lg:py-2 xl:py-3 outline-none rounded-lg"></textarea>
-                    </div>
-                    <div class="flex flex-row gap-x-6 mt-4 lg:mt-4 xl:mt-8">
-                        <button type="submit"
-                            class="cursor-pointer primary text-white px-6 py-4 lg:px-4 text-sm lg:py-3 rounded-lg font-semibold shadow-md text-tertiary">
-                            Send Enquiry
-                        </button>
-                    </div>
-                </form>
-            </div>
-        </div>
-        <!-- testimonials -->
-        <div class="lg:px-25 py-10 lg:py-18 xl:py-20 primary-light font-family-primary px-2">
-            <h2 class="text-4xl font-bold text-hover font-family-secondary">What Our Guests Say</h2>
-            <p class="text-primary text-semibold text-sm  xl:text-lg lg:w-[50%] p-2">Discover how we have made memorable
-                moments for our
-                clients, delivering exceptional service and unforgettable experiences.</p>
-
-            <!-- Swiper Container -->
-            <div class="swiper testimonial w-full py-2 px-4 my-14">
-
-                <div class="swiper-wrapper w-full" id="testimonial">
-                    <!-- Dynamic content gets inserted here -->
-                    <div class="swiper-slide">
-                        <div
-                            class="w-full min-h-[320px] sm:w-[300px] border rounded-lg shadow-md text-sm p-5 bg-white hover:shadow-lg transition-shadow duration-300">
-                            <div class="flex gap-4 items-center border-b pb-4">
-                                <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749798372/THE_AURA_FL-01_czgosu.jpg"
-                                    alt="Emily R.'s testimonial" class="w-16 rounded-full shadow-sm">
-                                <div>
-                                    <h4 class="font-bold text-lg text-hover">Emily R.</h4>
-                                </div>
-                            </div>
-                            <div class="pt-4">
-                                <h3 class="text-lg font-semibold text-gray-600 pb-3">Wedding Reception</h3>
-                                <p class="text-gray-700 text-justify text-md">The service was outstanding, and the venue
-                                    was beyond our expectations. Thank you for making our day unforgettable!</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="swiper-slide">
-                        <div
-                            class="w-full min-h-[320px] sm:w-[300px] border rounded-lg shadow-md text-sm p-5 bg-white hover:shadow-lg transition-shadow duration-300">
-                            <div class="flex gap-4 items-center border-b pb-4">
-                                <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749798372/THE_AURA_FL-01_czgosu.jpg"
-                                    alt="Michael T.'s testimonial" class="w-16 rounded-full shadow-sm">
-                                <div>
-                                    <h4 class="font-bold text-lg text-hover">Michael T.</h4>
-                                </div>
-                            </div>
-                            <div class="pt-4">
-                                <h3 class="text-lg font-semibold text-gray-600 pb-3">Corporate Retreat</h3>
-                                <p class="text-gray-700 text-justify text-md">We had an amazing corporate event here.
-                                    The team was professional and ensured everything ran smoothly.</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="swiper-slide">
-                        <div
-                            class="w-full min-h-[320px] sm:w-[300px] border rounded-lg shadow-md text-sm p-5 bg-white hover:shadow-lg transition-shadow duration-300">
-                            <div class="flex gap-4 items-center border-b pb-4">
-                                <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749798372/THE_AURA_FL-01_czgosu.jpg"
-                                    alt="David G.'s testimonial" class="w-16 rounded-full shadow-sm">
-                                <div>
-                                    <h4 class="font-bold text-lg text-hover">David G.</h4>
-                                </div>
-                            </div>
-                            <div class="pt-4">
-                                <h3 class="text-lg font-semibold text-gray-600 pb-3">Charity Gala</h3>
-                                <p class="text-gray-700 text-justify text-md">From the stunning decor to the delicious
-                                    catering, every detail was perfect. A truly exceptional experience.</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="swiper-slide">
-                        <div
-                            class="w-full min-h-[320px] sm:w-[300px] border rounded-lg shadow-md text-sm p-5 bg-white hover:shadow-lg transition-shadow duration-300">
-                            <div class="flex gap-4 items-center border-b pb-4">
-                                <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749798372/THE_AURA_FL-01_czgosu.jpg"
-                                    alt="Emily R.'s testimonial" class="w-16 rounded-full shadow-sm">
-                                <div>
-                                    <h4 class="font-bold text-lg text-hover">Emily R.</h4>
-                                </div>
-                            </div>
-                            <div class="pt-4">
-                                <h3 class="text-lg font-semibold text-gray-600 pb-3">Wedding Reception</h3>
-                                <p class="text-gray-700 text-justify text-md">The service was outstanding, and the venue
-                                    was beyond our expectations. Thank you for making our day unforgettable!</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="swiper-slide">
-                        <div
-                            class="w-full min-h-[320px] sm:w-[300px] border rounded-lg shadow-md text-sm p-5 bg-white hover:shadow-lg transition-shadow duration-300">
-                            <div class="flex gap-4 items-center border-b pb-4">
-                                <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749798372/THE_AURA_FL-01_czgosu.jpg"
-                                    alt="Sophie L.'s testimonial" class="w-16 rounded-full shadow-sm">
-                                <div>
-                                    <h4 class="font-bold text-lg text-hover">Sophie L.</h4>
-                                </div>
-                            </div>
-                            <div class="pt-4">
-                                <h3 class="text-lg font-semibold text-gray-600 pb-3">Anniversary Party</h3>
-                                <p class="text-gray-700 text-justify text-md">The venue was beautifully decorated, and
-                                    the staff was incredibly accommodating. Highly recommended!</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="swiper-slide">
-                        <div
-                            class="w-full min-h-[320px] sm:w-[300px] border rounded-lg shadow-md text-sm p-5 bg-white hover:shadow-lg transition-shadow duration-300">
-                            <div class="flex gap-4 items-center border-b pb-4">
-                                <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749798372/THE_AURA_FL-01_czgosu.jpg"
-                                    alt="David G.'s testimonial" class="w-16 rounded-full shadow-sm">
-                                <div>
-                                    <h4 class="font-bold text-lg text-hover">David G.</h4>
-                                </div>
-                            </div>
-                            <div class="pt-4">
-                                <h3 class="text-lg font-semibold text-gray-600 pb-3">Charity Gala</h3>
-                                <p class="text-gray-700 text-justify text-md">From the stunning decor to the delicious
-                                    catering, every detail was perfect. A truly exceptional experience.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="swiper-pagination w-[50%]"></div>
-
-                <!-- Swiper scrollbar -->
-                <!-- <div class="swiper-scrollbar w-[50%] bg-white"></div> -->
-
-            </div>
-        </div>
-
-        <!-- Gallery -->
-        <div class="py-12 bg-gray-100">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <h2 class="text-4xl font-bold text-hover font-family-secondary text-center">Our Gallery</h2>
-                <div class="hidden lg:flex mb-8 space-x-4 px-2 pt-4 items-center justify-center">
-                    <button
-                        class="btn-category w-36 px-3 py-2 rounded-lg shadow-md shadow-white border clicked cursor-pointer"
-                        data-category="all">All</button>
-                    <button class="btn-category w-36 px-3 py-2 rounded-lg shadow-md shadow-white border cursor-pointer"
-                        data-category="rooms">Rooms</button>
-                    <button class="btn-category w-36 px-3 py-2 rounded-lg shadow-md shadow-white border cursor-pointer"
-                        data-category="pool">Swimming Pool</button>
-                    <button class="btn-category w-36 px-3 py-2 rounded-lg shadow-md shadow-white border cursor-pointer"
-                        data-category="indoor">Indoor Spaces</button>
-                    <button class="btn-category w-36 px-3 py-2 rounded-lg shadow-md shadow-white border cursor-pointer"
-                        data-category="outdoor">Outdoor Spaces</button>
-                </div>
-                <div id="gallery-grid"
-                    class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-3 gap-6 mt-10">
-                    <div class="gallery-item" data-category="rooms">
-                        <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749798373/THE_AURA_FL-01_y623r5.png"
-                            alt="Room" class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
-                    </div>
-                    <div class="gallery-item" data-category="pool">
-                        <img src="" alt="Swimming Pool"
-                            class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
-                    </div>
-                    <div class="gallery-item" data-category="indoor">
-                        <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749799224/MUKE1007_tpshkp.jpg"
-                            alt="Indoor Event Space"
-                            class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
-                    </div>
-                    <div class="gallery-item" data-category="outdoor">
+        </header>
+        <section class="shadow-md shadow-gray-100 ">
+            <!-- hero section -->
+            <!-- Slider main container -->
+            <div class="swiper hero-swiper w-full h-[36vh] lg:h-[100vh] primary">
+                <!-- Additional required wrapper -->
+                <div class="swiper-wrapper w-full">
+                    <!-- Slides -->
+                    <div class="swiper-slide shadow-md shadow-white hero ">
                         <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749797935/wmk3nqs3ftvejwhewg5v.jpg"
-                            alt="Outdoor Event Space"
-                            class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
+                            alt="">
+                        <div
+                            class="hidden absolute z-10 w-[90%] lg:w-[52%] p-4 lg:p-12 xl:p-24 rounded-xl bottom-5 shadow-sm shadow-gray-50 lg:bottom-30 left-4 lg:left-28 bg-black/40 lg:flex items-center justify-center lg:items-start flex-col">
+                            <h1
+                                class="text-hover text-lg lg:text-4xl font-bold pb-5 font-family-secondary text-primary">
+                                Creating Memories Since 1990</h1>
+                            <p class="text-white text-sm lg:text-xl">With decades of expertise, <strong> The Aura
+                                    Banquet &
+                                    Resort</strong> has been the destination for elegance, luxury, and unparalleled
+                                hospitality.</p>
+                            <div class="mt-5">
+                                <a href="service.html"
+                                    class=" cursor-pointer text-xs lg:text-sm font-bold hover:bg-black/90 text-hover bg-white  text-tertiary transition-all-100 inline-block px-6 py-4 lg:py-3 xl:py-4 rounded-lg">Explore
+                                    Our Services</a>
+                            </div>
+                        </div>
                     </div>
-                    <div class="gallery-item" data-category="rooms">
-                        <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749799051/MUKE0988_epaxmf.jpg"
-                            alt="Room" class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
+                    <div class="swiper-slide shadow-md shadow-white hero ">
+                        <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749798225/MUKE1003_iwrkzr.jpg"
+                            alt="">
+                        <div
+                            class="hidden absolute z-10 w-[90%] lg:w-[56%] p-4 lg:p-12 xl:p-24 rounded-xl bottom-5 shadow-sm shadow-gray-50 lg:bottom-30 left-4 lg:left-28 bg-black/40 lg:flex items-center justify-center lg:items-start flex-col">
+                            <h1
+                                class="text-hover text-lg lg:text-4xl font-bold pb-5 font-family-secondary text-primary">
+                                Where Elegance Meets Celebration</h1>
+                            <p class="text-white text-sm lg:text-xl">Transforming every occasion into an unforgettable
+                                experience with luxurious venues, bespoke services, and timeless charm.</p>
+                            <div class="mt-6">
+                                <a href="contact.html"
+                                    class=" cursor-pointer text-xs lg:text-sm font-bold hover:bg-black/90 text-hover bg-white  text-tertiary transition-all-100 inline-block px-6 py-4 lg:py-3 xl:py-4 rounded-lg">Plan
+                                    Your Event Now</a>
+                            </div>
+                        </div>
                     </div>
-                    <div class="gallery-item" data-category="pool">
-                        <img src="" alt="Swimming Pool"
-                            class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
+                    <div class="swiper-slide shadow-md shadow-white hero ">
+                        <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749797977/wuoktys57dirc3gxwqxi.jpg"
+                            alt="">
+                        <div
+                            class="hidden absolute z-10 w-[90%] lg:w-[52%] p-4 lg:p-12 xl:p-24 rounded-xl bottom-5 shadow-sm shadow-gray-50 lg:bottom-30 left-4 lg:left-28 bg-black/40 lg:flex items-center justify-center lg:items-start flex-col">
+                            <h1
+                                class="text-hover text-lg lg:text-4xl font-bold pb-5 font-family-secondary text-primary">
+                                Get
+                                in Touch with Us</h1>
+                            <p class="text-white text-sm lg:text-xl">We’re here to make your special moments
+                                unforgettable.
+                                Reach out to us for inquiries, bookings, or assistance!</p>
+                            <div class="mt-6">
+                                <a href="contact.html"
+                                    class=" cursor-pointer text-xs lg:text-sm font-bold hover:bg-black/90 text-hover bg-white  text-tertiary transition-all-100 inline-block px-6 py-4 lg:py-3 xl:py-4 shadow-md rounded-lg">Enquire
+                                    Now</a>
+                            </div>
+                        </div>
                     </div>
-                    <div class="gallery-item" data-category="indoor">
-                        <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749799646/MUKE1043_hglb0r.jpg"
-                            alt="Indoor Event Space"
-                            class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
+
+                </div>
+                <!-- If we need pagination -->
+                <div class="swiper-pagination"></div>
+
+                <!-- If we need navigation buttons -->
+                <div class="swiper-button-prev w-30 h-30 rounded-full border bg-black/60 text-primary overflow-hideen">
+                </div>
+                <div class="swiper-button-next w-30 h-30 rounded-full border bg-black/60 text-primary overflow-hideen">
+                </div>
+            </div>
+
+            <!-- about Us -->
+
+            <section id="about-us" class="lg:px-25 py-10 lg:py-18 xl:py-20 font-family-primary px-2">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div>
+                        <div class="mb-8">
+                            <h2 class="text-4xl font-bold text-hover font-family-secondary mb-4">About Us</h2>
+                            <p class="text-gray-700 leading-relaxed lg:text-sm xl:text-lg xl:mr-40 lg:mr-20">Welcome to
+                                Aura
+                                Banquet & Resort– where
+                                cherished memories are made. We specialize in creating enchanting spaces for all your
+                                life's
+                                special moments, from elegant weddings to corporate events.</p>
+                        </div>
+                        <div
+                            class="lg:hidden shadow-lg shadow-green-950 rounded-lg overflow-hideen object-cover p-1 mb-8">
+                            <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749797791/rd1op9nyutt3sf3pqsk1.jpg"
+                                alt="" class="w-full h-full rounded-lg">
+                        </div>
+                        <!-- History and Experience -->
+                        <div class="grid sm:grid-cols-1 md:grid-cols-2 gap-4 mr-6 ml-2 lg:ml-0">
+                            <div class="flex flex-row my-2 gap-x-6">
+                                <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749797359/hgamcpypoficmffbo2eb.png"
+                                    alt="" class="w-16 h-16">
+                                <div>
+                                    <h3 class="text-xl font-semibold text-hover my-1"> 500 sq. ft.</h3>
+                                    <p class="text-xs font-bold text-primary">Square Feet Area</p>
+                                </div>
+                            </div>
+                            <div class="flex flex-row  my-2 gap-x-6">
+                                <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749797364/e4p0y0habh5rke1yr3yz.png"
+                                    alt="" class="w-16 h-16">
+                                <div>
+                                    <h3 class="text-xl font-semibold text-hover my-1">40+</h3>
+                                    <p class="text-xs font-bold text-primary">Years of Experience</p>
+                                </div>
+                            </div>
+                            <div class="flex flex-row gap-x-6">
+                                <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749797364/cqj6shb23p20ahpsoyde.png"
+                                    alt="" class="w-16 h-16">
+                                <div>
+                                    <h3 class="text-xl font-semibold text-hover my-1">300+ </h3>
+                                    <p class="text-xs font-bold text-primary">Ceremonies Hosted</p>
+                                </div>
+                            </div>
+                            <div class="flex flex-row gap-x-6">
+                                <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749797360/loklot7lurs7sfyjeum9.png"
+                                    alt="" class="w-16 h-16">
+                                <div>
+                                    <h3 class="text-xl font-semibold text-hover my-1">Up to 1,000</h3>
+                                    <p class="text-xs font-bold text-primary">Guest Capacity</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-10">
+                            <a href="about.html"
+                                class="cursor-pointer primary text-white px-6 py-4 lg:px-4 text-sm lg:py-3 rounded-lg font-semibold shadow-md text-tertiary">Read
+                                More</a>
+                        </div>
                     </div>
-                    <div class="gallery-item" data-category="outdoor">
-                        <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749799041/MUKE0962_hemd16.jpg"
-                            alt="Outdoor Event Space"
-                            class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
+                    <div class="hidden lg:block shadow-lg shadow-green-950 rounded-lg overflow-hideen object-cover p-1">
+                        <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749797791/rd1op9nyutt3sf3pqsk1.jpg"
+                            alt="" class="w-full h-full rounded-lg">
                     </div>
-                    <div class="gallery-item" data-category="rooms">
-                        <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749799051/MUKE0983_qgexhb.jpg"
-                            alt="Room" class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
+                </div>
+
+            </section>
+            <!-- why choose us -->
+            <div class="lg:px-25 py-10 lg:py-18 xl:py-20 primary-light font-family-primary px-2">
+                <h2 class="text-4xl font-bold text-hover font-family-secondary">Why Choose Us ?</h2>
+                <p class="text-primary text-semibold text-sm xl:text-lg lg:w-[50%] p-2">At The Aura Banquet & Resort, we
+                    ensure your events are as
+                    extraordinary as you envision them.</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4  my-6 mt-10">
+                    <div class="p-6 border-r-0 lg:border-r border-b bg-secondary text-primary">
+                        <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749797353/gsmklnbph4uv4bpeobnf.png"
+                            alt="" class="w-24 h-24 mb-2">
+                        <h3 class="text-2xl lg:text-lg xl:text-2xl font-semibold mb-2 text-hover">Elegant Venue Design
+                        </h3>
+                        <p>Luxurious interiors and customizable themes tailored to your needs.</p>
                     </div>
-                    <div class="gallery-item" data-category="pool">
-                        <img src="" alt="Swimming Pool"
-                            class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
+                    <div class="p-6 border-r-0 lg:border-r border-b bg-secondary text-primary">
+                        <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749797353/p5xxvz2zq4mmcxd1echn.png"
+                            alt="" class="w-24 h-24 mb-2">
+                        <h3 class="text-2xl lg:text-lg xl:text-2xl font-semibold mb-2 text-hover">Exceptional
+                            Hospitality
+                        </h3>
+                        <p>Our trained staff and event managers ensure a seamless experience.</p>
                     </div>
-                    <div class="gallery-item" data-category="indoor">
-                        <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749799319/MUKE1013_bouhlx.jpg"
-                            alt="Indoor Event Space"
-                            class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
+                    <div
+                        class="p-6 border-r-0 lg:border-l-0 xl:border-l-0 xl:border-r border-b bg-secondary text-primary">
+                        <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749797353/ewewoikyeesodpcgfwzx.png"
+                            alt="" class="w-24 h-24 mb-2">
+                        <h3 class="text-2xl lg:text-lg xl:text-2xl font-semibold mb-2 text-hover">Comprehensive Services
+                        </h3>
+                        <p>From catering to decor, we cover every aspect to make your event unforgettable.</p>
                     </div>
-                    <div class="gallery-item" data-category="outdoor">
-                        <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749799043/MUKE0973_q5cfoe.jpg"
-                            alt="Outdoor Event Space"
-                            class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
+                    <div class="p-6 lg:border-r xl:border-r-0 xl:border-l border-b bg-secondary text-primary">
+                        <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749797353/lrnqjkpi6mfgspdmu3g6.png"
+                            alt="" class="w-24 h-24 mb-2">
+                        <h3 class="text-2xl lg:text-lg xl:text-2xl font-semibold mb-2 text-hover">Luxurious Rooms</h3>
+                        <p>Relax in our elegantly designed rooms for a perfect getaway.</p>
                     </div>
-                    <div class="gallery-item" data-category="rooms">
-                        <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749799256/MUKE1032_u7tchl.jpg"
-                            alt="Room" class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
+                    <div class="p-6 border-r-0 lg:border-r border-b xl:border-b-0 bg-secondary text-primary">
+                        <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749797353/vegb8jxzcswvw0fufymx.png"
+                            alt="" class="w-24 h-24 mb-2">
+                        <h3 class="text-2xl lg:text-lg xl:text-2xl font-semibold mb-2 text-hover">Scenic Swimming Pool
+                        </h3>
+                        <p>Host poolside parties or unwind with a stunning view.</p>
                     </div>
-                    <div class="gallery-item" data-category="pool">
-                        <img src="" alt="Swimming Pool"
-                            class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
+                    <div
+                        class="p-6 border-r-0 lg:border-l-0 xl:border-l-0 xl:border-r border-b xl:border-b-0 bg-secondary text-primary">
+                        <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749797354/kaqv0ix7ukprox14xxam.png"
+                            alt="" class="w-24 h-24 mb-2">
+                        <h3 class="text-2xl lg:text-lg xl:text-2xl font-semibold mb-2 text-hover">Outdoor Spaces</h3>
+                        <p>Celebrate under the open sky in our lush, green venues.</p>
                     </div>
-                    <div class="gallery-item" data-category="indoor">
-                        <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749799293/MUKE1041_pnjxxy.jpg"
-                            alt="Indoor Event Space"
-                            class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
+                    <div class="p-6 lg:border-r bg-secondary text-primary">
+                        <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749797354/ff9mbapvdm5txragawze.png"
+                            alt="" class="w-24 h-24 mb-2">
+                        <h3 class="text-2xl lg:text-lg xl:text-2xl font-semibold mb-2 text-hover">Indoor Spaces</h3>
+                        <p>Elegant halls designed to host unforgettable events.</p>
                     </div>
-                    <div class="gallery-item" data-category="outdoor">
-                        <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749799046/MUKE0975_wrlljz.jpg"
-                            alt="Outdoor Event Space"
-                            class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
+                    <div class="p-6 lg:border-r xl:border-r-0 bg-secondary text-primary">
+                        <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749797354/d9jfn81vv9bwxhpkcyxz.png"
+                            alt="" class="w-24 h-24 mb-2">
+                        <h3 class="text-2xl lg:text-lg xl:text-2xl font-semibold mb-2 text-hover">Ample Parking
+                            Facilities
+                        </h3>
+                        <p>Ample parking space ensures convenience and ease for all your guests.</p>
                     </div>
-                    <div class="gallery-item" data-category="rooms">
-                        <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749799054/MUKE0996_jpdh3w.jpg"
-                            alt="Room" class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
-                    </div>
-                    <div class="gallery-item" data-category="pool">
-                        <img src="" alt="Swimming Pool"
-                            class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
-                    </div>
-                    <div class="gallery-item" data-category="indoor">
-                        <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749799177/MUKE1005_vbzm8n.jpg"
-                            alt="Indoor Event Space"
-                            class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
-                    </div>
-                    <div class="gallery-item" data-category="outdoor">
-                        <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749798932/1_dvgqwn.jpg"
-                            alt="Outdoor Event Space"
-                            class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
-                    </div>
-                    <div class="gallery-item" data-category="indoor">
-                        <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749797853/rtacweylzids6l3hkmhg.jpg"
-                            alt="Indoor Event Space"
-                            class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
+                </div>
+
+            </div>
+            <!-- parallax -->
+            <div
+                class="hidden lg:flex parallax w-full h-[30vh] lg:h-[90vh] relative items-center justify-start lg:px-25 border border-red-400">
+                <div
+                    class=" lg:block bg-black/30 lg:bg-black/50  w-[80%] mx-auto p-3 lg:py-12 lg:px-14 xl:py-16 xl:px-20 rounded-lg shadow-lg">
+                    <h2
+                        class="text-md lg:text-xl xl:text-3xl font-bold text-secondary font-family-primary leading-snug">
+                        Book Your Dream Event Today
+                    </h2>
+                    <p class="text-sm lg:text-xl xl:text-2xl text-white mt-2 lg:mt-4">
+                        Spaces are filling fast – contact us now to secure your date!
+                    </p>
+                    <div class="flex mt-2 lg:mt-4">
+                        <a href="contact.html"
+                            class="primary text-white px-6 py-4 rounded-lg font-semibold shadow-md text-tertiary">
+                            Book Now
+                        </a>
                     </div>
                 </div>
             </div>
-        </div>
+            <!-- Services section -->
+            <div class="lg:px-25 py-10 lg:py-18 xl:py-20 primary-light font-family-primary px-2">
+                <h2 class="text-4xl font-bold text-hover font-family-secondary">Our Services</h2>
+                <p class="text-primary text-semibold text-sm xl:text-lg lg:w-[50%] p-2">Discover the exclusive services
+                    we
+                    offer to make your events extraordinary.</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 lg:gap-10 xl:gap-16 mt-10">
+                    <!-- Card 1: Event Hosting -->
+                    <div class="group perspective">
+                        <div
+                            class="relative w-90 h-96 lg:w-70 lg:h-80 xl:w-90 xl:h-96 mx-auto transition-transform duration-500 transform-style-preserve group-hover:rotate-y-180 shadow-lg shadow-green-950">
+                            <!-- Front Side -->
+                            <div
+                                class="absolute w-full h-full backface-hidden bg-white shadow-lg flex flex-col items-center justify-center rounded-lg">
+                                <img src="assets/services/s1.png" alt="">
+                                <h3 class="text-lg font-bold text-hover">Event Hosting</h3>
+                            </div>
+                            <!-- Back Side -->
+                            <div
+                                class="absolute w-full h-full backface-hidden primary text-white shadow-lg flex items-center justify-center rotate-y-180 rounded-lg ">
+                                <ul class="flex flex-col gap-y-2 text-lg list-disc">
+                                    <li>Weddings</li>
+                                    <li>Corporate Events</li>
+                                    <li>Birthday Parties</li>
+                                    <li>Anniversaries</li>
+                                    <li>Social Gatherings</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
 
+                    <!-- Card 2: Venue Features -->
+                    <div class="group perspective">
+                        <div
+                            class="relative w-90 h-96 lg:w-70 lg:h-80 xl:w-90 xl:h-96 mx-auto transition-transform duration-500 transform-style-preserve group-hover:rotate-y-180 shadow-lg shadow-green-950">
+                            <!-- Front Side -->
+                            <div
+                                class="absolute w-full h-full backface-hidden bg-white shadow-lg flex flex-col items-center justify-center rounded-lg">
+                                <img src="assets/services/s2.png" alt="">
+                                <h3 class="text-lg font-bold text-hover">Venue Features</h3>
+                            </div>
+                            <!-- Back Side -->
+                            <div
+                                class="absolute w-full h-full backface-hidden primary text-white shadow-lg flex items-center justify-center rotate-y-180 rounded-lg">
+                                <ul class="flex flex-col gap-y-2 text-lg list-disc mx-2">
+                                    <li>Grand Ballroom</li>
+                                    <li>Outdoor Lawn</li>
+                                    <li>Swimming Pool Area</li>
+                                    <li>Themed Décor Options</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
 
+                    <!-- Card 3: Catering Services -->
+                    <div class="group perspective">
+                        <div
+                            class="relative w-90 h-96 lg:w-70 lg:h-80 xl:w-90 xl:h-96 mx-auto transition-transform duration-500 transform-style-preserve group-hover:rotate-y-180 shadow-lg shadow-green-950">
+                            <!-- Front Side -->
+                            <div
+                                class="absolute w-full h-full backface-hidden bg-white shadow-lg flex flex-col items-center justify-center rounded-lg">
+                                <img src="assets/services/s3.png" alt="">
+                                <h3 class="text-lg font-bold text-hover">Catering Services</h3>
+                            </div>
+                            <!-- Back Side -->
+                            <div
+                                class="absolute w-full h-full backface-hidden primary text-white shadow-lg flex items-center justify-center rotate-y-180 rounded-lg">
+                                <ul class="flex flex-col gap-y-2 text-lg list-disc">
+                                    <li>Customizable Menus</li>
+                                    <li>Live Food Counters</li>
+                                    <li>Bar Services</li>
+                                    <li>Live Food Counters</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
 
+                    <!-- Card 4: On-Site Services -->
+                    <div class="group perspective">
+                        <div
+                            class="relative w-90 h-96 lg:w-70 lg:h-80 xl:w-90 xl:h-96 mx-auto transition-transform duration-500 transform-style-preserve group-hover:rotate-y-180 shadow-lg shadow-green-950">
+                            <!-- Front Side -->
+                            <div
+                                class="absolute w-full h-full backface-hidden bg-white shadow-lg flex flex-col items-center justify-center rounded-lg">
+                                <img src="assets/services/s4.png" alt="">
+                                <h3 class="text-lg font-bold text-hover">On-Site Services</h3>
+                            </div>
+                            <!-- Back Side -->
+                            <div
+                                class="absolute w-full h-full backface-hidden primary text-white shadow-lg flex items-center justify-center rotate-y-180 rounded-lg">
+                                <ul class="flex flex-col gap-y-2 text-lg list-disc mx-2">
+                                    <li>Event Planning </li>
+                                    <li>Audio-Visual Setup</li>
+                                    <li>Stage and Lighting</li>
+                                    <li>Photography</li>
+                                    <li>Videography</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
 
-    </section>
-    <footer class="shadow-md shadow-gray-100 border pt-4 lg:pt-12 bg-black">
-        <div class="lg:mx-25 flex flex-col lg:flex-row py-2 lg:py-12">
-            <div class="w-full lg:w-60 xl:w-80 h-fit ">
-                <a href="index.html" class="w-full block mx-auto lg:mx-0 px-3 lg:px-2"><img
-                        src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749798373/THE_AURA_FL-01_y623r5.png"
-                        alt="" class="w-40 lg:w-30 xl:w-42"></a>
-                <!-- contact details -->
-                <ul class="hidden lg:flex w-48 px-2 py-2 text-primary gap-x-1 my-1">
-                    <li class="w-8 h-8 shadow rounded-full  mx-1.2 shadow-green-300 ">
-                        <a href="www.youtube.com/@TheAuraHotels"
-                            class="w-full h-full flex items-center justify-center text-tertiary">
-                            <i class="fa-brands fa-youtube text-2xl"></i>
-                        </a>
-                    </li>
-                    <li class="w-8 h-8  shadow rounded-full shadow-green-300 mx-1.2">
-                        <a href="www.facebook.com/theaurahotels"
-                            class="w-full h-full flex items-center justify-center text-tertiary">
-                            <i class="fa-brands fa-facebook text-2xl "></i>
-                        </a>
-                    </li>
-                    <li class="w-8 h-8 shadow rounded-full  mx-1.2 shadow-green-300 ">
-                        <a href="www.instagram.com/theaura_hotels"
-                            class="w-full h-full flex items-center justify-center text-tertiary">
-                            <i class="fa-brands fa-instagram text-2xl"></i>
-                        </a>
-                    </li>
+                    <!-- Card 5: Premium Add-Ons -->
+                    <div class="group perspective">
+                        <div
+                            class="relative w-90 h-96 lg:w-70 lg:h-80 xl:w-90 xl:h-96 mx-auto transition-transform duration-500 transform-style-preserve group-hover:rotate-y-180 shadow-lg shadow-green-950">
+                            <!-- Front Side -->
+                            <div
+                                class="absolute w-full h-full backface-hidden bg-white shadow-lg flex flex-col items-center justify-center rounded-lg">
+                                <img src="assets/services/s5.png" alt="">
+                                <h3 class="text-lg font-bold text-hover">Optional Premium Add-Ons</h3>
+                            </div>
+                            <!-- Back Side -->
+                            <div
+                                class="absolute w-full h-full backface-hidden primary text-white shadow-lg flex items-center justify-center rotate-y-180 rounded-lg">
+                                <ul class="flex flex-col gap-y-2 text-lg list-disc mx-2">
+                                    <li>Luxury Car Rentals </li>
+                                    <li>Spa and Wellness</li>
+                                    <li>Destination Wedding</li>
+                                    <li>Green Weddings</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
 
-                </ul>
+                    <!-- Card 6: Guest Experience -->
+                    <div class="group perspective">
+                        <div
+                            class="relative w-90 h-96 lg:w-70 lg:h-80 xl:w-90 xl:h-96 mx-auto transition-transform duration-500 transform-style-preserve group-hover:rotate-y-180 shadow-lg shadow-green-950">
+                            <!-- Front Side -->
+                            <div
+                                class="absolute w-full h-full backface-hidden bg-white shadow-lg flex flex-col items-center justify-center rounded-lg">
+                                <img src="assets/services/s6.png" alt="">
+                                <h3 class="text-lg font-bold text-hover">Guest Experience</h3>
+                            </div>
+                            <!-- Back Side -->
+                            <div
+                                class="absolute w-full h-full backface-hidden primary text-white shadow-lg flex items-center justify-center rotate-y-180 rounded-lg">
+                                <ul class="flex flex-col gap-y-2 text-lg list-disc mx-2">
+                                    <li>Ample Parking with Valet</li>
+                                    <li>Luxurious Accommodation</li>
+                                    <li>24/7 Customer Support</li>
+                                    <li>Dedicated Hospitality Team</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div class="w-full lg:w-60  xl:w-80 my-2 lg:my-0">
-                <h3 class="text-hover font-semibold text-2xl lg:text-xl xl:text-2xl font-family-primary">Quick Links
-                </h3>
-                <ul class="lg:px-2 my-2 lg:my-1 xl:my-2">
-                    <li>
-                        <a href="index.html"
-                            class="text-primary text-tertiary font-family-primary py-1 lg:text-sm xl:text-lg">Home</a>
-                    </li>
-                    <li>
-                        <a href="about.html"
-                            class="text-primary text-tertiary font-family-primary py-1 lg:text-sm xl:text-lg">About
-                            Us</a>
-                    </li>
-                    <li>
-                        <a href="service.html"
-                            class="text-primary text-tertiary font-family-primary py-1 lg:text-sm xl:text-lg">Services</a>
-                    </li>
-                    <li>
-                        <a href="gallery.html"
-                            class="text-primary text-tertiary font-family-primary py-1 lg:text-sm xl:text-lg">Gallery</a>
-                    </li>
-                    <li>
-                        <a href="contact.html"
-                            class="text-primary text-tertiary font-family-primary py-1 lg:text-sm xl:text-lg">Contact
-                            Us</a>
-                    </li>
-                </ul>
-            </div>
-            <div class="w-full lg:w-60  xl:w-80 my-2 lg:my-0">
-                <h3 class="text-hover font-semibold text-2xl lg:text-xl xl:text-2xl font-family-primary">Useful Links
-                </h3>
-                <ul class="lg:px-2 my-2 lg:my-1 xl:my-2 text-primary font-family-primary">
-                    <li><a href=""
-                            class="text-primary text-tertiary font-family-primary py-1 lg:text-sm xl:text-lg">Privacy
-                            Policy</a></li>
-                    <li><a href=""
-                            class="text-primary text-tertiary font-family-primary py-1 lg:text-sm xl:text-lg">Terms &
-                            Conditions</a></li>
-                    <li><a href=""
-                            class="text-primary text-tertiary font-family-primary py-1 lg:text-sm xl:text-lg">FAQs</a>
-                    </li>
-                    <li><a href=""
-                            class="text-primary text-tertiary font-family-primary py-1 lg:text-sm xl:text-lg">Book an
-                            appointment</a></li>
-                </ul>
-            </div>
-            <div class="w-full lg:w-60 xl:w-80 ">
-                <h3 class="text-hover font-semibold text-2xl lg:text-xl xl:text-2xl font-family-primary"> Connect With
-                    Us</h3>
-                <address class="text-sm xl:text-lg text-primary font-family-primary mt-2 mb-1 lg:my-2">Near Supertech
-                    Capetown, Sector 74, Noida, Uttar Pradesh 201304</address>
-                <ul class="text-primary font-family-primary ">
-                    <li>
-                        <a href="tel:9599194171" class="text-sm xl:text-md text-tertiary">
-                            +91 9599-194-171
-                        </a>
-                    </li>
-                    <li>
-                        <a href="mailto:theaurahotelbanquets@gmail.com" class="text-sm xl:text-md text-tertiary">
-                            theaurahotelbanquets@gmail.com
-                        </a>
-                    </li>
+            <!-- contact details -->
+            <div class="lg:px-25 lg:px-25 py-10 lg:py-18 xl:py-20 flex font-family-primary flex-wrap">
 
-                </ul>
+                <div class="w-full lg:w-[50%] px-4 lg:px-12 py-5 text-primary">
+                    <div class="py-2">
+                        <h3 class="text-hover text-3xl font-bold pb-5 font-family-secondary">Get In Touch</h3>
+                        <address class="lg:text-sm xl:text-md flex gap-x-2 lg:items-start"><i
+                                class="fa-solid fa-location-dot text-hover text-xl"></i>Near Supertech Capetown, Sector
+                            74,
+                            Noida, Uttar Pradesh 201304</address>
+                        <ul class="flex flex-col my-3 gap-1 ">
+                            <li><a href="tel:9599194171" class="text-tertiary text-sm flex items-center gap-x-2"><i
+                                        class="fa-solid fa-phone text-md text-hover"></i>+91 9599-194-171</a></li>
+                            <li><a href="mailto:theaurahotelbanquets@gmail.com"
+                                    class="text-tertiary text-sm flex gap-x-2 items-center"><i
+                                        class="fa-solid fa-envelope text-lg text-hover"></i>theaurahotelbanquets@gmail.com</a>
+                            </li>
+                        </ul>
 
+                    </div>
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3503.7083602694474!2d77.3904811!3d28.578519!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cef02bf0979ed%3A0x67b77728e5301dff!2sThe%20Aura!5e0!3m2!1sen!2sin!4v1749532221057!5m2!1sen!2sin"
+                        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                        class="hidden w-full lg:block p-3 shadow-md shadow-gray-100 h-[330px] border rounded-xl"></iframe>
+                </div>
+                <div
+                    class="w-full lg:w-[50%] mx-2 lg:mx-0 shadow-lg shadow-gray-200 px-6 py-6 border rounded-xl text-primary">
+                    <!-- <h3 class="text-3xl font-bold pb-5">To Enquire</h3> -->
+                    <form action="">
+                        <div class="flex flex-col my-2">
+                            <label for="name" class="text-sm text-hover my-1">Name</label>
+                            <input type="text" id="name" name="Name"
+                                class="text-sm shadow-md shadow-gray-200 border px-2 py-2 lg:py-2 xl:py-3 outline-none rounded-lg" />
+                        </div>
+                        <div class="flex flex-col my-2">
+                            <label for="email" class="text-sm text-hover my-1">Email</label>
+                            <input type="email" id="email" name="Email"
+                                class="text-sm shadow-md shadow-gray-200 border px-2 py-2 lg:py-2 xl:py-3 outline-none rounded-lg">
+                        </div>
+                        <div class="flex flex-col my-2">
+                            <label for="eventType" class="text-sm text-hover my-1">Event Type</label>
+                            <select name="EventType" id="eventType"
+                                class="text-sm shadow-md shadow-gray-200 border px-2 py-2 lg:py-2 xl:py-3 outline-none rounded-lg">
+                                <option value="">--Select Event Type--</option>
+                                <option value="Commercial">Commercial Event</option>
+                            </select>
+                        </div>
+                        <div class="flex flex-col my-2">
+                            <label for="prefferedDate" class="text-sm text-hover my-1">Preferred Date</label>
+                            <input type="Date" id="prefferedDate" name="PrefferedDate"
+                                class="text-sm shadow-md shadow-gray-200 border px-2 py-2 lg:py-2 xl:py-3 outline-none rounded-lg">
+                        </div>
+                        <div class="flex flex-col my-2">
+                            <label for="msg" class="text-sm text-hover my-1">Message</label>
+                            <textarea name="Message" id="msg" rows="4"
+                                class="text-sm shadow-md shadow-gray-200 border px-2 py-2 lg:py-2 xl:py-3 outline-none rounded-lg"></textarea>
+                        </div>
+                        <div class="flex flex-row gap-x-6 mt-4 lg:mt-4 xl:mt-8">
+                            <button type="submit"
+                                class="cursor-pointer primary text-white px-6 py-4 lg:px-4 text-sm lg:py-3 rounded-lg font-semibold shadow-md text-tertiary">
+                                Send Enquiry
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <!-- testimonials -->
+            <div class="lg:px-25 py-10 lg:py-18 xl:py-20 primary-light font-family-primary px-2">
+                <h2 class="text-4xl font-bold text-hover font-family-secondary">What Our Guests Say</h2>
+                <p class="text-primary text-semibold text-sm  xl:text-lg lg:w-[50%] p-2">Discover how we have made
+                    memorable
+                    moments for our
+                    clients, delivering exceptional service and unforgettable experiences.</p>
+
+                <!-- Swiper Container -->
+                <div class="swiper testimonial w-full py-2 px-4 my-14">
+
+                    <div class="swiper-wrapper w-full" id="testimonial">
+                        <!-- Dynamic content gets inserted here -->
+                        <div class="swiper-slide">
+                            <div
+                                class="w-full min-h-[320px] sm:w-[300px] border rounded-lg shadow-md text-sm p-5 bg-white hover:shadow-lg transition-shadow duration-300">
+                                <div class="flex gap-4 items-center border-b pb-4">
+                                    <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749798372/THE_AURA_FL-01_czgosu.jpg"
+                                        alt="Emily R.'s testimonial" class="w-16 rounded-full shadow-sm">
+                                    <div>
+                                        <h4 class="font-bold text-lg text-hover">Emily R.</h4>
+                                    </div>
+                                </div>
+                                <div class="pt-4">
+                                    <h3 class="text-lg font-semibold text-gray-600 pb-3">Wedding Reception</h3>
+                                    <p class="text-gray-700 text-justify text-md">The service was outstanding, and the
+                                        venue
+                                        was beyond our expectations. Thank you for making our day unforgettable!</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div
+                                class="w-full min-h-[320px] sm:w-[300px] border rounded-lg shadow-md text-sm p-5 bg-white hover:shadow-lg transition-shadow duration-300">
+                                <div class="flex gap-4 items-center border-b pb-4">
+                                    <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749798372/THE_AURA_FL-01_czgosu.jpg"
+                                        alt="Michael T.'s testimonial" class="w-16 rounded-full shadow-sm">
+                                    <div>
+                                        <h4 class="font-bold text-lg text-hover">Michael T.</h4>
+                                    </div>
+                                </div>
+                                <div class="pt-4">
+                                    <h3 class="text-lg font-semibold text-gray-600 pb-3">Corporate Retreat</h3>
+                                    <p class="text-gray-700 text-justify text-md">We had an amazing corporate event
+                                        here.
+                                        The team was professional and ensured everything ran smoothly.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div
+                                class="w-full min-h-[320px] sm:w-[300px] border rounded-lg shadow-md text-sm p-5 bg-white hover:shadow-lg transition-shadow duration-300">
+                                <div class="flex gap-4 items-center border-b pb-4">
+                                    <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749798372/THE_AURA_FL-01_czgosu.jpg"
+                                        alt="David G.'s testimonial" class="w-16 rounded-full shadow-sm">
+                                    <div>
+                                        <h4 class="font-bold text-lg text-hover">David G.</h4>
+                                    </div>
+                                </div>
+                                <div class="pt-4">
+                                    <h3 class="text-lg font-semibold text-gray-600 pb-3">Charity Gala</h3>
+                                    <p class="text-gray-700 text-justify text-md">From the stunning decor to the
+                                        delicious
+                                        catering, every detail was perfect. A truly exceptional experience.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div
+                                class="w-full min-h-[320px] sm:w-[300px] border rounded-lg shadow-md text-sm p-5 bg-white hover:shadow-lg transition-shadow duration-300">
+                                <div class="flex gap-4 items-center border-b pb-4">
+                                    <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749798372/THE_AURA_FL-01_czgosu.jpg"
+                                        alt="Emily R.'s testimonial" class="w-16 rounded-full shadow-sm">
+                                    <div>
+                                        <h4 class="font-bold text-lg text-hover">Emily R.</h4>
+                                    </div>
+                                </div>
+                                <div class="pt-4">
+                                    <h3 class="text-lg font-semibold text-gray-600 pb-3">Wedding Reception</h3>
+                                    <p class="text-gray-700 text-justify text-md">The service was outstanding, and the
+                                        venue
+                                        was beyond our expectations. Thank you for making our day unforgettable!</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div
+                                class="w-full min-h-[320px] sm:w-[300px] border rounded-lg shadow-md text-sm p-5 bg-white hover:shadow-lg transition-shadow duration-300">
+                                <div class="flex gap-4 items-center border-b pb-4">
+                                    <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749798372/THE_AURA_FL-01_czgosu.jpg"
+                                        alt="Sophie L.'s testimonial" class="w-16 rounded-full shadow-sm">
+                                    <div>
+                                        <h4 class="font-bold text-lg text-hover">Sophie L.</h4>
+                                    </div>
+                                </div>
+                                <div class="pt-4">
+                                    <h3 class="text-lg font-semibold text-gray-600 pb-3">Anniversary Party</h3>
+                                    <p class="text-gray-700 text-justify text-md">The venue was beautifully decorated,
+                                        and
+                                        the staff was incredibly accommodating. Highly recommended!</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div
+                                class="w-full min-h-[320px] sm:w-[300px] border rounded-lg shadow-md text-sm p-5 bg-white hover:shadow-lg transition-shadow duration-300">
+                                <div class="flex gap-4 items-center border-b pb-4">
+                                    <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749798372/THE_AURA_FL-01_czgosu.jpg"
+                                        alt="David G.'s testimonial" class="w-16 rounded-full shadow-sm">
+                                    <div>
+                                        <h4 class="font-bold text-lg text-hover">David G.</h4>
+                                    </div>
+                                </div>
+                                <div class="pt-4">
+                                    <h3 class="text-lg font-semibold text-gray-600 pb-3">Charity Gala</h3>
+                                    <p class="text-gray-700 text-justify text-md">From the stunning decor to the
+                                        delicious
+                                        catering, every detail was perfect. A truly exceptional experience.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-pagination w-[50%]"></div>
+
+                    <!-- Swiper scrollbar -->
+                    <!-- <div class="swiper-scrollbar w-[50%] bg-white"></div> -->
+
+                </div>
             </div>
 
-        </div>
-        <div class="lg:mx-25 border-t-1 border-white my-1 text-primary text-center py-4 lg:text-xs xl:text-lg">
-            <p>Copyright © 2025. All rights reserved. Powered by RANTechnology</p>
-        </div>
-    </footer>
+            <!-- Gallery -->
+            <div class="py-12 bg-gray-100">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <h2 class="text-4xl font-bold text-hover font-family-secondary text-center">Our Gallery</h2>
+                    <div class="hidden lg:flex mb-8 space-x-4 px-2 pt-4 items-center justify-center">
+                        <button
+                            class="btn-category w-36 px-3 py-2 rounded-lg shadow-md shadow-white border clicked cursor-pointer"
+                            data-category="all">All</button>
+                        <button
+                            class="btn-category w-36 px-3 py-2 rounded-lg shadow-md shadow-white border cursor-pointer"
+                            data-category="rooms">Rooms</button>
+                        <button
+                            class="btn-category w-36 px-3 py-2 rounded-lg shadow-md shadow-white border cursor-pointer"
+                            data-category="pool">Swimming Pool</button>
+                        <button
+                            class="btn-category w-36 px-3 py-2 rounded-lg shadow-md shadow-white border cursor-pointer"
+                            data-category="indoor">Indoor Spaces</button>
+                        <button
+                            class="btn-category w-36 px-3 py-2 rounded-lg shadow-md shadow-white border cursor-pointer"
+                            data-category="outdoor">Outdoor Spaces</button>
+                    </div>
+                    <div id="gallery-grid"
+                        class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-3 gap-6 mt-10">
+                        <div class="gallery-item" data-category="rooms">
+                            <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749798373/THE_AURA_FL-01_y623r5.png"
+                                alt="Room" class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
+                        </div>
+                        <div class="gallery-item" data-category="pool">
+                            <img src="" alt="Swimming Pool"
+                                class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
+                        </div>
+                        <div class="gallery-item" data-category="indoor">
+                            <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749799224/MUKE1007_tpshkp.jpg"
+                                alt="Indoor Event Space"
+                                class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
+                        </div>
+                        <div class="gallery-item" data-category="outdoor">
+                            <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749797935/wmk3nqs3ftvejwhewg5v.jpg"
+                                alt="Outdoor Event Space"
+                                class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
+                        </div>
+                        <div class="gallery-item" data-category="rooms">
+                            <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749799051/MUKE0988_epaxmf.jpg"
+                                alt="Room" class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
+                        </div>
+                        <div class="gallery-item" data-category="pool">
+                            <img src="" alt="Swimming Pool"
+                                class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
+                        </div>
+                        <div class="gallery-item" data-category="indoor">
+                            <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749799646/MUKE1043_hglb0r.jpg"
+                                alt="Indoor Event Space"
+                                class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
+                        </div>
+                        <div class="gallery-item" data-category="outdoor">
+                            <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749799041/MUKE0962_hemd16.jpg"
+                                alt="Outdoor Event Space"
+                                class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
+                        </div>
+                        <div class="gallery-item" data-category="rooms">
+                            <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749799051/MUKE0983_qgexhb.jpg"
+                                alt="Room" class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
+                        </div>
+                        <div class="gallery-item" data-category="pool">
+                            <img src="" alt="Swimming Pool"
+                                class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
+                        </div>
+                        <div class="gallery-item" data-category="indoor">
+                            <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749799319/MUKE1013_bouhlx.jpg"
+                                alt="Indoor Event Space"
+                                class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
+                        </div>
+                        <div class="gallery-item" data-category="outdoor">
+                            <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749799043/MUKE0973_q5cfoe.jpg"
+                                alt="Outdoor Event Space"
+                                class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
+                        </div>
+                        <div class="gallery-item" data-category="rooms">
+                            <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749799256/MUKE1032_u7tchl.jpg"
+                                alt="Room" class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
+                        </div>
+                        <div class="gallery-item" data-category="pool">
+                            <img src="" alt="Swimming Pool"
+                                class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
+                        </div>
+                        <div class="gallery-item" data-category="indoor">
+                            <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749799293/MUKE1041_pnjxxy.jpg"
+                                alt="Indoor Event Space"
+                                class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
+                        </div>
+                        <div class="gallery-item" data-category="outdoor">
+                            <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749799046/MUKE0975_wrlljz.jpg"
+                                alt="Outdoor Event Space"
+                                class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
+                        </div>
+                        <div class="gallery-item" data-category="rooms">
+                            <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749799054/MUKE0996_jpdh3w.jpg"
+                                alt="Room" class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
+                        </div>
+                        <div class="gallery-item" data-category="pool">
+                            <img src="" alt="Swimming Pool"
+                                class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
+                        </div>
+                        <div class="gallery-item" data-category="indoor">
+                            <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749799177/MUKE1005_vbzm8n.jpg"
+                                alt="Indoor Event Space"
+                                class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
+                        </div>
+                        <div class="gallery-item" data-category="outdoor">
+                            <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749798932/1_dvgqwn.jpg"
+                                alt="Outdoor Event Space"
+                                class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
+                        </div>
+                        <div class="gallery-item" data-category="indoor">
+                            <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749797853/rtacweylzids6l3hkmhg.jpg"
+                                alt="Indoor Event Space"
+                                class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+
+        </section>
+        <footer class="shadow-md shadow-gray-100 border pt-4 lg:pt-12 bg-black">
+            <div class="lg:mx-25 flex flex-col lg:flex-row py-2 lg:py-12">
+                <div class="w-full lg:w-60 xl:w-80 h-fit ">
+                    <a href="index.html" class="w-full block mx-auto lg:mx-0 px-3 lg:px-2"><img
+                            src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749798373/THE_AURA_FL-01_y623r5.png"
+                            alt="" class="w-40 lg:w-30 xl:w-42"></a>
+                    <!-- contact details -->
+                    <ul class="hidden lg:flex w-48 px-2 py-2 text-primary gap-x-1 my-1">
+                        <li class="w-8 h-8 shadow rounded-full  mx-1.2 shadow-green-300 ">
+                            <a href="www.youtube.com/@TheAuraHotels"
+                                class="w-full h-full flex items-center justify-center text-tertiary">
+                                <i class="fa-brands fa-youtube text-2xl"></i>
+                            </a>
+                        </li>
+                        <li class="w-8 h-8  shadow rounded-full shadow-green-300 mx-1.2">
+                            <a href="www.facebook.com/theaurahotels"
+                                class="w-full h-full flex items-center justify-center text-tertiary">
+                                <i class="fa-brands fa-facebook text-2xl "></i>
+                            </a>
+                        </li>
+                        <li class="w-8 h-8 shadow rounded-full  mx-1.2 shadow-green-300 ">
+                            <a href="www.instagram.com/theaura_hotels"
+                                class="w-full h-full flex items-center justify-center text-tertiary">
+                                <i class="fa-brands fa-instagram text-2xl"></i>
+                            </a>
+                        </li>
+
+                    </ul>
+                </div>
+                <div class="w-full lg:w-60  xl:w-80 my-2 lg:my-0">
+                    <h3 class="text-hover font-semibold text-2xl lg:text-xl xl:text-2xl font-family-primary">Quick Links
+                    </h3>
+                    <ul class="lg:px-2 my-2 lg:my-1 xl:my-2">
+                        <li>
+                            <a href="index.html"
+                                class="text-primary text-tertiary font-family-primary py-1 lg:text-sm xl:text-lg">Home</a>
+                        </li>
+                        <li>
+                            <a href="about.html"
+                                class="text-primary text-tertiary font-family-primary py-1 lg:text-sm xl:text-lg">About
+                                Us</a>
+                        </li>
+                        <li>
+                            <a href="service.html"
+                                class="text-primary text-tertiary font-family-primary py-1 lg:text-sm xl:text-lg">Services</a>
+                        </li>
+                        <li>
+                            <a href="gallery.html"
+                                class="text-primary text-tertiary font-family-primary py-1 lg:text-sm xl:text-lg">Gallery</a>
+                        </li>
+                        <li>
+                            <a href="contact.html"
+                                class="text-primary text-tertiary font-family-primary py-1 lg:text-sm xl:text-lg">Contact
+                                Us</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="w-full lg:w-60  xl:w-80 my-2 lg:my-0">
+                    <h3 class="text-hover font-semibold text-2xl lg:text-xl xl:text-2xl font-family-primary">Useful
+                        Links
+                    </h3>
+                    <ul class="lg:px-2 my-2 lg:my-1 xl:my-2 text-primary font-family-primary">
+                        <li><a href=""
+                                class="text-primary text-tertiary font-family-primary py-1 lg:text-sm xl:text-lg">Privacy
+                                Policy</a></li>
+                        <li><a href=""
+                                class="text-primary text-tertiary font-family-primary py-1 lg:text-sm xl:text-lg">Terms
+                                &
+                                Conditions</a></li>
+                        <li><a href=""
+                                class="text-primary text-tertiary font-family-primary py-1 lg:text-sm xl:text-lg">FAQs</a>
+                        </li>
+                        <li><a href=""
+                                class="text-primary text-tertiary font-family-primary py-1 lg:text-sm xl:text-lg">Book
+                                an
+                                appointment</a></li>
+                    </ul>
+                </div>
+                <div class="w-full lg:w-60 xl:w-80 ">
+                    <h3 class="text-hover font-semibold text-2xl lg:text-xl xl:text-2xl font-family-primary"> Connect
+                        With
+                        Us</h3>
+                    <address class="text-sm xl:text-lg text-primary font-family-primary mt-2 mb-1 lg:my-2">Near
+                        Supertech
+                        Capetown, Sector 74, Noida, Uttar Pradesh 201304</address>
+                    <ul class="text-primary font-family-primary ">
+                        <li>
+                            <a href="tel:9599194171" class="text-sm xl:text-md text-tertiary">
+                                +91 9599-194-171
+                            </a>
+                        </li>
+                        <li>
+                            <a href="mailto:theaurahotelbanquets@gmail.com" class="text-sm xl:text-md text-tertiary">
+                                theaurahotelbanquets@gmail.com
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+            <div class="lg:mx-25 border-t-1 border-white my-1 text-primary text-center py-4 lg:text-xs xl:text-lg">
+                <p>Copyright © 2025. All rights reserved. Powered by RANTechnology</p>
+            </div>
+        </footer>
+    </div>
+
 
     <!-- script -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="js/preloader.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
     <script src="js/header.js"></script>
     <script src="js/swiper.js"></script>
