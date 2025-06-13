@@ -137,7 +137,7 @@
                             hospitality.</p>
                         <div class="mt-5">
                             <a href="service.html"
-                                class=" cursor-pointer text-xs lg:text-sm font-bold hover:bg-black/90 text-hover bg-white  text-tertiary transition-all-100 inline-block px-6 py-4 rounded-lg">Explore
+                                class=" cursor-pointer text-xs lg:text-sm font-bold hover:bg-black/90 text-hover bg-white  text-tertiary transition-all-100 inline-block px-6 py-4 lg:py-3 xl:py-4 rounded-lg">Explore
                                 Our Services</a>
                         </div>
                     </div>
@@ -152,7 +152,7 @@
                             experience with luxurious venues, bespoke services, and timeless charm.</p>
                         <div class="mt-6">
                             <a href="contact.html"
-                                class=" cursor-pointer text-xs lg:text-sm font-bold hover:bg-black/90 text-hover bg-white  text-tertiary transition-all-100 inline-block px-6 py-4 rounded-lg">Plan
+                                class=" cursor-pointer text-xs lg:text-sm font-bold hover:bg-black/90 text-hover bg-white  text-tertiary transition-all-100 inline-block px-6 py-4 lg:py-3 xl:py-4 rounded-lg">Plan
                                 Your Event Now</a>
                         </div>
                     </div>
@@ -168,7 +168,7 @@
                             Reach out to us for inquiries, bookings, or assistance!</p>
                         <div class="mt-6">
                             <a href="contact.html"
-                                class=" cursor-pointer text-xs lg:text-sm font-bold hover:bg-black/90 text-hover bg-white  text-tertiary transition-all-100 inline-block px-6 py-4 shadow-md rounded-lg">Enquire
+                                class=" cursor-pointer text-xs lg:text-sm font-bold hover:bg-black/90 text-hover bg-white  text-tertiary transition-all-100 inline-block px-6 py-4 lg:py-3 xl:py-4 shadow-md rounded-lg">Enquire
                                 Now</a>
                         </div>
                     </div>
@@ -197,9 +197,12 @@
                             cherished memories are made. We specialize in creating enchanting spaces for all your life's
                             special moments, from elegant weddings to corporate events.</p>
                     </div>
-
+                    <div class="lg:hidden shadow-lg shadow-green-950 rounded-lg overflow-hideen object-cover p-1 mb-8">
+                        <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749797791/rd1op9nyutt3sf3pqsk1.jpg"
+                            alt="" class="w-full h-full rounded-lg">
+                    </div>
                     <!-- History and Experience -->
-                    <div class="grid sm:grid-cols-1 md:grid-cols-2 gap-4 mr-6">
+                    <div class="grid sm:grid-cols-1 md:grid-cols-2 gap-4 mr-6 ml-2 lg:ml-0">
                         <div class="flex flex-row my-2 gap-x-6">
                             <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749797359/hgamcpypoficmffbo2eb.png"
                                 alt="" class="w-16 h-16">
@@ -236,11 +239,11 @@
 
                     <div class="mt-10">
                         <a href="about.html"
-                            class="primary text-white px-6 py-4 rounded-lg font-semibold shadow-md text-tertiary">Read
+                            class="cursor-pointer primary text-white px-6 py-4 lg:px-4 text-sm lg:py-3 rounded-lg font-semibold shadow-md text-tertiary">Read
                             More</a>
                     </div>
                 </div>
-                <div class="shadow-lg shadow-green-950 rounded-lg overflow-hideen object-cover p-1">
+                <div class="hidden lg:block shadow-lg shadow-green-950 rounded-lg overflow-hideen object-cover p-1">
                     <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749797791/rd1op9nyutt3sf3pqsk1.jpg"
                         alt="" class="w-full h-full rounded-lg">
                 </div>
@@ -333,7 +336,7 @@
             <h2 class="text-4xl font-bold text-hover font-family-secondary">Our Services</h2>
             <p class="text-primary text-semibold text-sm xl:text-lg lg:w-[50%] p-2">Discover the exclusive services we
                 offer to make your events extraordinary.</p>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-16 mt-10">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 lg:gap-10 xl:gap-16 mt-10">
                 <!-- Card 1: Event Hosting -->
                 <div class="group perspective">
                     <div
@@ -506,17 +509,17 @@
                     <div class="flex flex-col my-2">
                         <label for="name" class="text-sm text-hover my-1">Name</label>
                         <input type="text" id="name" name="Name"
-                            class="text-sm shadow-md shadow-gray-200 border px-2 py-2 lg:py-1 xl:py-2 outline-none rounded-lg" />
+                            class="text-sm shadow-md shadow-gray-200 border px-2 py-2 lg:py-2 xl:py-3 outline-none rounded-lg" />
                     </div>
                     <div class="flex flex-col my-2">
                         <label for="email" class="text-sm text-hover my-1">Email</label>
                         <input type="email" id="email" name="Email"
-                            class="text-sm shadow-md shadow-gray-200 border px-2 py-2 lg:py-1 xl:py-2 outline-none rounded-lg">
+                            class="text-sm shadow-md shadow-gray-200 border px-2 py-2 lg:py-2 xl:py-3 outline-none rounded-lg">
                     </div>
                     <div class="flex flex-col my-2">
                         <label for="eventType" class="text-sm text-hover my-1">Event Type</label>
                         <select name="EventType" id="eventType"
-                            class="text-sm shadow-md shadow-gray-200 border px-2 py-2 lg:py-1 xl:py-2 outline-none rounded-lg">
+                            class="text-sm shadow-md shadow-gray-200 border px-2 py-2 lg:py-2 xl:py-3 outline-none rounded-lg">
                             <option value="">--Select Event Type--</option>
                             <option value="Commercial">Commercial Event</option>
                         </select>
@@ -524,16 +527,16 @@
                     <div class="flex flex-col my-2">
                         <label for="prefferedDate" class="text-sm text-hover my-1">Preferred Date</label>
                         <input type="Date" id="prefferedDate" name="PrefferedDate"
-                            class="text-sm shadow-md shadow-gray-200 border px-2 py-2 lg:py-1 xl:py-2 outline-none rounded-lg">
+                            class="text-sm shadow-md shadow-gray-200 border px-2 py-2 lg:py-2 xl:py-3 outline-none rounded-lg">
                     </div>
                     <div class="flex flex-col my-2">
                         <label for="msg" class="text-sm text-hover my-1">Message</label>
                         <textarea name="Message" id="msg" rows="4"
-                            class="text-sm shadow-md shadow-gray-200 border px-2 py-2 lg:py-1 xl:py-2 outline-none rounded-lg"></textarea>
+                            class="text-sm shadow-md shadow-gray-200 border px-2 py-2 lg:py-2 xl:py-3 outline-none rounded-lg"></textarea>
                     </div>
-                    <div class="flex flex-row my-3 gap-x-6">
+                    <div class="flex flex-row gap-x-6 mt-4 lg:mt-4 xl:mt-8">
                         <button type="submit"
-                            class="cursor-pointer primary text-white px-6 py-4 rounded-lg font-semibold shadow-md text-tertiary">
+                            class="cursor-pointer primary text-white px-6 py-4 lg:px-4 text-sm lg:py-3 rounded-lg font-semibold shadow-md text-tertiary">
                             Send Enquiry
                         </button>
                     </div>
@@ -668,18 +671,20 @@
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <h2 class="text-4xl font-bold text-hover font-family-secondary text-center">Our Gallery</h2>
                 <div class="hidden lg:flex mb-8 space-x-4 px-2 pt-4 items-center justify-center">
-                    <button class="btn-category w-36 px-3 py-2 rounded-lg shadow-md shadow-white border clicked"
+                    <button
+                        class="btn-category w-36 px-3 py-2 rounded-lg shadow-md shadow-white border clicked cursor-pointer"
                         data-category="all">All</button>
-                    <button class="btn-category w-36 px-3 py-2 rounded-lg shadow-md shadow-white border"
+                    <button class="btn-category w-36 px-3 py-2 rounded-lg shadow-md shadow-white border cursor-pointer"
                         data-category="rooms">Rooms</button>
-                    <button class="btn-category w-36 px-3 py-2 rounded-lg shadow-md shadow-white border"
+                    <button class="btn-category w-36 px-3 py-2 rounded-lg shadow-md shadow-white border cursor-pointer"
                         data-category="pool">Swimming Pool</button>
-                    <button class="btn-category w-36 px-3 py-2 rounded-lg shadow-md shadow-white border"
+                    <button class="btn-category w-36 px-3 py-2 rounded-lg shadow-md shadow-white border cursor-pointer"
                         data-category="indoor">Indoor Spaces</button>
-                    <button class="btn-category w-36 px-3 py-2 rounded-lg shadow-md shadow-white border"
+                    <button class="btn-category w-36 px-3 py-2 rounded-lg shadow-md shadow-white border cursor-pointer"
                         data-category="outdoor">Outdoor Spaces</button>
                 </div>
-                <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-3 gap-6 mt-10">
+                <div id="gallery-grid"
+                    class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-3 gap-6 mt-10">
                     <div class="gallery-item" data-category="rooms">
                         <img src="https://res.cloudinary.com/di2oizyaa/image/upload/v1749798373/THE_AURA_FL-01_y623r5.png"
                             alt="Room" class="w-full h-64 object-cover rounded-lg shadow-md hover:opacity-90">

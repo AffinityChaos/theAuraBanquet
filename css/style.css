@@ -170,13 +170,11 @@ element.style {
     width: 100%;
     height: 100%;
     transform: scale(0);
-    transform-origin:
 }
 .swiper-horizontal>.swiper-pagination-progressbar, .swiper-pagination-progressbar.swiper-pagination-horizontal{
     width:30%;
     margin:50px auto 0 auto;
     position: relative;
-
 }
 .hero::after{
     content: '';
@@ -230,5 +228,8 @@ element.style {
     .parallax {
         background-size: contain;
         background-position: center center;
+    }
+    .swiper-horizontal>.swiper-pagination-progressbar, .swiper-pagination-progressbar.swiper-pagination-horizontal{
+        width:70%;
     }
 }
