@@ -112,6 +112,8 @@ generateGallery();
 // Add filtering functionality
 buttons.forEach(button => {
     button.addEventListener('click', () => {
+        buttons.forEach( btn =>{btn.classList.remove('clicked')})
+        button.classList.add('clicked');
         const category = button.getAttribute('data-category');
         const items = document.querySelectorAll('.gallery-item'); // Re-fetch items
         items.forEach(item => {

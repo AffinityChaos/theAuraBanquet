@@ -202,6 +202,10 @@ element.style {
   backface-visibility: hidden;
 }
 
+.clicked{
+    background:linear-gradient(135deg, #1D3557, #343A40);
+    color:var(--hover)
+}
 /* medium size */
 @media only screen and (max-width:768px) {
     header {
