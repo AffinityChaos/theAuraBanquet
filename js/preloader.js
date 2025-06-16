@@ -31,20 +31,20 @@ document.addEventListener("DOMContentLoaded", () => {
             }
         });
     };
-    setInterval(updateLoadingText, 1000);
+    setInterval(updateLoadingText, 1500);
 
     // Hide Preloader and Transition to Main Content
     window.addEventListener("load", () => {
         gsap.to(preloader, {
             opacity: 0,
-            duration: 6,
+            duration: 3,
             onComplete: () => preloader.remove(),
         });
 
         gsap.to(mainContent, {
             opacity: 1,
             duration: 2,
-            delay: 5,
+            delay: 3,
             onStart: () => mainContent.classList.remove("hidden"),
         });
     });

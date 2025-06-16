@@ -27,7 +27,7 @@
             <img src="assets/THE AURA FL-01.png" alt="" class="w-45">
         </div>
         <!-- Custom Loading Text -->
-            <h1 id="dynamic-text" class="mt-6 text-gray-200 text-lg font-semibold"></h1>
+        <h1 id="dynamic-text" class="mt-6 text-gray-200 text-lg font-semibold"></h1>
     </div>
 
     <!-- Main Content -->
@@ -535,38 +535,47 @@
                 <div
                     class="w-full lg:w-[50%] mx-2 lg:mx-0 shadow-lg shadow-gray-200 px-6 py-6 border rounded-xl text-primary">
                     <!-- <h3 class="text-3xl font-bold pb-5">To Enquire</h3> -->
-                    <form action="">
+                    <form action="mail.php" method="post">
                         <div class="flex flex-col my-2">
                             <label for="name" class="text-sm text-hover my-1">Name</label>
                             <input type="text" id="name" name="Name"
-                                class="text-sm shadow-md shadow-gray-200 border px-2 py-2 lg:py-2 xl:py-3 outline-none rounded-lg" />
+                                class="text-sm shadow-md shadow-gray-200 border px-2 py-2 lg:py-1 xl:py-2 outline-none rounded-lg" />
                         </div>
                         <div class="flex flex-col my-2">
                             <label for="email" class="text-sm text-hover my-1">Email</label>
                             <input type="email" id="email" name="Email"
-                                class="text-sm shadow-md shadow-gray-200 border px-2 py-2 lg:py-2 xl:py-3 outline-none rounded-lg">
+                                class="text-sm shadow-md shadow-gray-200 border px-2 py-2 lg:py-1 xl:py-2 outline-none rounded-lg" />
+                        </div>
+                        <div class="flex flex-col my-2">
+                            <label for="mobile" class="text-sm text-hover my-1">Mobile</label>
+                            <input type="tel" id="mobile" name="Mobile"
+                                class="text-sm shadow-md shadow-gray-200 border px-2 py-2 lg:py-1 xl:py-2 outline-none rounded-lg" />
                         </div>
                         <div class="flex flex-col my-2">
                             <label for="eventType" class="text-sm text-hover my-1">Event Type</label>
                             <select name="EventType" id="eventType"
-                                class="text-sm shadow-md shadow-gray-200 border px-2 py-2 lg:py-2 xl:py-3 outline-none rounded-lg">
+                                class="text-sm shadow-md shadow-gray-200 border px-2 py-2 lg:py-1 xl:py-2 outline-none rounded-lg">
                                 <option value="">--Select Event Type--</option>
                                 <option value="Commercial">Commercial Event</option>
+                                <option value="Social">Social Event</option>
+                                <option value="Wedding">Wedding Event</option>
+                                <option value="Birthday">Birthday Event</option>
                             </select>
                         </div>
                         <div class="flex flex-col my-2">
                             <label for="prefferedDate" class="text-sm text-hover my-1">Preferred Date</label>
                             <input type="Date" id="prefferedDate" name="PrefferedDate"
-                                class="text-sm shadow-md shadow-gray-200 border px-2 py-2 lg:py-2 xl:py-3 outline-none rounded-lg">
+                                class="text-sm shadow-md shadow-gray-200 border px-2 py-2 lg:py-1 xl:py-2 outline-none rounded-lg" />
                         </div>
                         <div class="flex flex-col my-2">
                             <label for="msg" class="text-sm text-hover my-1">Message</label>
                             <textarea name="Message" id="msg" rows="4"
-                                class="text-sm shadow-md shadow-gray-200 border px-2 py-2 lg:py-2 xl:py-3 outline-none rounded-lg"></textarea>
+                                class="text-sm shadow-md shadow-gray-200 border px-2 py-2 lg:py-1 xl:py-2 outline-none rounded-lg"
+                                placeholder="Include number of guests and other event related information"></textarea>
                         </div>
-                        <div class="flex flex-row gap-x-6 mt-4 lg:mt-4 xl:mt-8">
+                        <div class="flex flex-row my-3 gap-x-6">
                             <button type="submit"
-                                class="cursor-pointer primary text-white px-6 py-4 lg:px-4 text-sm lg:py-3 rounded-lg font-semibold shadow-md text-tertiary">
+                                class="cursor-pointer bg-black/80 text-white px-6 py-4 rounded-lg font-semibold shadow-md text-tertiary hover:bg-black/20">
                                 Send Enquiry
                             </button>
                         </div>
