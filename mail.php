@@ -8,7 +8,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $message = htmlspecialchars($_POST['Message']);
 
     // Recipient Email
-    $to = "owner@example.com"; // Replace with the owner's email address
+    $to = "theaurahotelbanquets@gmail.com"; // Replace with the owner's email address
     $subject = "New Event Enquiry: $eventType";
 
     // Email Body
