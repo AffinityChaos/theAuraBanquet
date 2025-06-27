@@ -4,7 +4,6 @@ document.addEventListener("DOMContentLoaded", () => {
     const dynamicText = document.getElementById("dynamic-text");
     const mainContent = document.querySelector(".main-content");
 
-    // Loading messages
     const loadingMessages = [
         "Preparing your grand experience...",
         "Setting up the perfect ambiance...",
@@ -12,14 +11,14 @@ document.addEventListener("DOMContentLoaded", () => {
     ];
     let messageIndex = 0;
 
-    // GSAP Logo Reveal Animation
-    gsap.fromTo(
+    // GSAP Logo Animation (runs for 4 seconds)
+    const logoAnimation = gsap.fromTo(
         logo,
         { strokeDasharray: "0 100" },
-        { strokeDasharray: "100 0", duration: 2, repeat: -1, ease: "power2.inOut" }
+        { strokeDasharray: "100 0", duration: 2, repeat: 1, ease: "power2.inOut" }
     );
 
-    // GSAP Custom Loading Text Animation
+    // Dynamic Text Animation
     const updateLoadingText = () => {
         gsap.to(dynamicText, {
             opacity: 0,
@@ -31,20 +30,21 @@ document.addEventListener("DOMContentLoaded", () => {
             }
         });
     };
-    setInterval(updateLoadingText, 1500);
+    const textInterval = setInterval(updateLoadingText, 1500);
 
-    // Hide Preloader and Transition to Main Content
+    // Hide Preloader and Show Main Content
     window.addEventListener("load", () => {
+        clearInterval(textInterval); // Stop text updates
         gsap.to(preloader, {
             opacity: 0,
-            duration: 3,
+            duration: 1.5, // Reduced animation duration
             onComplete: () => preloader.remove(),
         });
 
         gsap.to(mainContent, {
             opacity: 1,
-            duration: 2,
-            delay: 3,
+            duration: 1.5,
+            delay: 1.5, // Sync with preloader hiding
             onStart: () => mainContent.classList.remove("hidden"),
         });
     });
